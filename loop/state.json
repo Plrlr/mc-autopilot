@@ -2704,7 +2704,7 @@
   "2026-12-03": 1,
   "2026-12-04": 2,
   "2026-12-05": 3,
-  "2026-12-06": 1
+  "2026-12-06": 2
  },
  "evolve_days": {
   "2026-09-27": 1,
@@ -3198,7 +3198,7 @@
    "result": "racing"
   }
  ],
- "gen": 651,
+ "gen": 652,
  "gene_specs": {
   "bed.table_first": {
    "def": 0.0,
@@ -67249,7 +67249,88 @@
   "n": 2858
  },
  "next_id": 507,
- "pending": null,
+ "pending": {
+  "data_tasks": [
+   {
+    "asset": "rods-gen350-eval-g330-2.zip",
+    "kind": "start",
+    "late": true,
+    "seed": "D652-4vw3c6",
+    "stage": "rods",
+    "synthetic": false
+   },
+   {
+    "kind": "natural",
+    "seed": "D652-95atah",
+    "stage": "spawn",
+    "synthetic": false
+   }
+  ],
+  "gen": 652,
+  "lineup": [
+   "g486",
+   "g504",
+   "g505",
+   "g506"
+  ],
+  "runs": [
+   "eval-g486-0",
+   "eval-g486-1",
+   "eval-g486-2",
+   "eval-g486-3",
+   "eval-g504-0",
+   "eval-g504-1",
+   "eval-g504-2",
+   "eval-g504-3",
+   "eval-g505-0",
+   "eval-g505-1",
+   "eval-g505-2",
+   "eval-g505-3",
+   "eval-g506-0",
+   "eval-g506-1",
+   "eval-g506-2",
+   "eval-g506-3",
+   "data-g486-0",
+   "data-g486-1"
+  ],
+  "seeds": [
+   "L652-ef9z59",
+   "L652-6vrr37",
+   "L652-2ynw6s",
+   "L652-vcaf5g"
+  ],
+  "sha": "cd02a2b64d9b92c1f9695439651f5f63de2d3663",
+  "started": "2026-12-06T03:40:25+00:00",
+  "tasks": [
+   {
+    "kind": "natural",
+    "seed": "L652-ef9z59",
+    "stage": "spawn",
+    "synthetic": false
+   },
+   {
+    "kind": "natural",
+    "seed": "L652-6vrr37",
+    "stage": "spawn",
+    "synthetic": false
+   },
+   {
+    "asset": "nether-gen604-eval-g486-5.zip",
+    "kind": "start",
+    "seed": "L652-2ynw6s",
+    "stage": "nether",
+    "synthetic": false
+   },
+   {
+    "kind": "combat",
+    "minutes": 10,
+    "scenario": "combat",
+    "seed": "L652-vcaf5g",
+    "stage": "combat",
+    "synthetic": false
+   }
+  ]
+ },
  "race_evidence_version": 2,
  "score_since_gen": 560,
  "score_version": 5,
