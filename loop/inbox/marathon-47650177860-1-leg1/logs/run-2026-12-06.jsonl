@@ -1,0 +1,1124 @@
+{"event":"autopilot_on","detail":"brain\u003dlearned none","t":1796560661498}
+{"event":"params","detail":"params: g486@gen653 (28 genes) changed\u003d{\"death.recover_value\":1.0,\"combat.shield_guard\":1.0,\"gather.coal_extra\":3.0,\"gather.coal_view_dist\":16.0,\"route.armor_before_portal\":1.0,\"pearls.provoke_s\":19.0,\"gear.sword_early\":1.0,\"move.shore_first\":1.0,\"fortress.anchor_scope\":1.0,\"portal.prepare_work_area\":1.0,\"portal.reserve_lava_bucket\":1.0,\"brain.utility\":1.0,\"portal.site_maker\":1.0,\"combat.ignore_walled_mobs\":1.0,\"night.shelter_exit\":1.0,\"nav.surface_v2\":1.0,\"nav.unstuck_v2\":1.0,\"stuck.item_progress\":1.0,\"bed.table_first\":1.0,\"skill.ruined_portal\":1.0,\"skill.stash\":1.0,\"skill.enderman_warped\":1.0,\"loop.stuck_s\":17.0,\"learned.weight\":1.0,\"plan.readiness\":1.0}","t":1796560661501}
+{"layer":"strategist","brain":"rules","choice":"wood_tools","reason":"start","t":1796560661503}
+{"event":"learned","detail":"learned model: m651 (neural, 119246 parameters, 78 heads, danger model AUC 0.86, skill stats for 983 keys)","t":1796560661515}
+{"event":"gene","detail":"learned.gate off: closed","t":1796560661543}
+{"layer":"tactician","gs":0,"brain":"rules","trigger":"idle","goal":"wood_tools","options":["collect log:3","explore log"],"choice":"collect log:3","x":[1.0,1.0,0.0,0.0,0.0,0.984,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.077,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796560661546}
+{"event":"plan","detail":"1 wooden_pickaxe (plain) (0.7 min)","t":1796560661547}
+{"event":"skill_start","skill":"collect log:3","trigger":"idle","t":1796560661610}
+{"event":"skill_end","skill":"collect log:3","ok":true,"detail":"collected 3 log (seen blocks)","seconds":17.15,"t":1796560687317}
+{"event":"gene","detail":"learned.gate off: closed","t":1796560687320}
+{"layer":"tactician","gs":17,"brain":"rules","trigger":"skill_done","goal":"wood_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.969,0.0,0.0,0.0,0.0,0.0,0.188,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.077,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796560687320}
+{"event":"plan","detail":"1 wooden_pickaxe (plain) (0.2 min)","t":1796560687320}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796560687320}
+{"event":"skill_end","skill":"shore","ok":true,"detail":"reached dry ground with room to work","seconds":4.0,"t":1796560691304}
+{"layer":"tactician","gs":21,"brain":"rules","trigger":"skill_done","goal":"wood_tools","options":["craft planks:4","explore any"],"choice":"craft planks:4","x":[1.0,1.0,0.0,0.0,0.0,0.984,0.0,0.0,0.0,0.0,0.0,0.188,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.077,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796560691306}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796560691311}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796560691761}
+{"layer":"tactician","gs":21,"brain":"rules","trigger":"skill_done","goal":"wood_tools","options":["craft stick:4","explore any"],"choice":"craft stick:4","x":[1.0,1.0,0.0,0.0,0.0,0.984,0.0,0.0,0.0,0.0,0.0,0.125,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.077,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796560691763}
+{"event":"plan","detail":"1 wooden_pickaxe (plain) (0.1 min)","t":1796560691763}
+{"event":"skill_start","skill":"craft stick:4","trigger":"skill_done","t":1796560691764}
+{"event":"skill_end","skill":"craft stick:4","ok":true,"detail":"crafted 4 stick","seconds":0.45,"t":1796560692211}
+{"layer":"tactician","gs":22,"brain":"rules","trigger":"skill_done","goal":"wood_tools","options":["craft planks:4","explore any"],"choice":"craft planks:4","x":[1.0,1.0,0.0,0.0,0.0,0.984,0.0,0.0,0.0,0.0,0.0,0.125,0.125,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.077,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796560692212}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796560692212}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796560692647}
+{"layer":"tactician","gs":22,"brain":"rules","trigger":"skill_done","goal":"wood_tools","options":["craft crafting_table:1","explore any"],"choice":"craft crafting_table:1","x":[1.0,1.0,0.0,0.0,0.0,0.984,0.0,0.0,0.0,0.0,0.0,0.063,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.077,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796560692649}
+{"event":"skill_start","skill":"craft crafting_table:1","trigger":"skill_done","t":1796560692649}
+{"event":"skill_end","skill":"craft crafting_table:1","ok":true,"detail":"crafted 1 crafting_table","seconds":0.45,"t":1796560693090}
+{"layer":"tactician","gs":23,"brain":"rules","trigger":"skill_done","goal":"wood_tools","options":["craft planks:4","explore any"],"choice":"craft planks:4","x":[1.0,1.0,0.0,0.0,0.0,0.984,0.0,0.0,0.0,0.0,0.0,0.063,0.125,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.077,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796560693091}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796560693092}
+{"event":"milestone","detail":"1 at 23 s","t":1796560693215}
+{"layer":"strategist","brain":"rules","choice":"stone_tools","reason":"goal_done","t":1796560693215}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796560693567}
+{"layer":"tactician","gs":23,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["craft wooden_pickaxe:1","explore any"],"choice":"craft wooden_pickaxe:1","x":[1.0,1.0,0.0,0.0,0.0,0.984,0.0,0.0,0.0,0.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796560693568}
+{"event":"plan","detail":"1 stone_pickaxe (plain) (0.3 min)","t":1796560693569}
+{"event":"skill_start","skill":"craft wooden_pickaxe:1","trigger":"skill_done","t":1796560693569}
+{"event":"skill_end","skill":"craft wooden_pickaxe:1","ok":true,"detail":"crafted 1 wooden_pickaxe","seconds":0.85,"t":1796560694657}
+{"layer":"tactician","gs":24,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,0.0,0.984,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796560694658}
+{"event":"plan","detail":"1 stone_pickaxe (plain) (0.2 min)","t":1796560694658}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796560694658}
+{"event":"skill_end","skill":"shore","ok":true,"detail":"reached dry ground with room to work","seconds":10.0,"t":1796560708467}
+{"event":"gene","detail":"learned.gate off: closed","t":1796560708469}
+{"layer":"tactician","gs":34,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["collect stone:13","explore any"],"choice":"collect stone:13","x":[1.0,1.0,0.0,0.0,0.0,0.984,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796560708469}
+{"event":"skill_start","skill":"collect stone:13","trigger":"skill_done","t":1796560708469}
+{"event":"skill_end","skill":"collect stone:13","ok":false,"code":"INTERRUPTED","detail":"running out of air","seconds":57.05,"t":1796560771194}
+{"event":"reflex","detail":"drowning","t":1796560771194}
+{"event":"gene","detail":"learned.gate off: closed","t":1796560772701}
+{"layer":"tactician","gs":92,"brain":"rules","trigger":"idle","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796560772701}
+{"event":"plan","detail":"1 stone_pickaxe (plain) (0.1 min)","t":1796560772701}
+{"event":"skill_start","skill":"shore","trigger":"idle","t":1796560772701}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796560862807}
+{"event":"gene","detail":"learned.gate off: closed","t":1796560862810}
+{"layer":"tactician","gs":182,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796560862810}
+{"event":"skill_start","skill":"shore","trigger":"skill_failed","t":1796560862810}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796560952949}
+{"event":"gene","detail":"learned.gate off: closed","t":1796560952950}
+{"layer":"tactician","gs":272,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796560952950}
+{"event":"skill_start","skill":"shore","trigger":"skill_failed","t":1796560952951}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796561043042}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561043044}
+{"layer":"tactician","gs":363,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796561043044}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796561043044}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":36.5,"t":1796561079644}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561079645}
+{"layer":"tactician","gs":399,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796561079645}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796561079645}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":36.5,"t":1796561116190}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561116191}
+{"layer":"tactician","gs":436,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796561116191}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796561116191}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796561206256}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561206257}
+{"layer":"tactician","gs":526,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796561206258}
+{"event":"skill_start","skill":"shore","trigger":"skill_failed","t":1796561206258}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796561296295}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561296295}
+{"layer":"tactician","gs":616,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796561296296}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796561296296}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":36.0,"t":1796561332387}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561332388}
+{"layer":"tactician","gs":652,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796561332388}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796561332388}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":36.0,"t":1796561368383}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561368384}
+{"layer":"tactician","gs":688,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796561368384}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796561368385}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796561458428}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561458429}
+{"layer":"tactician","gs":778,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796561458429}
+{"event":"skill_start","skill":"shore","trigger":"skill_failed","t":1796561458429}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796561548481}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561548483}
+{"layer":"tactician","gs":868,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796561548483}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796561548483}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":34.5,"t":1796561582981}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561582982}
+{"layer":"tactician","gs":902,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796561582982}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796561582982}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":35.5,"t":1796561618576}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561618577}
+{"layer":"tactician","gs":938,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796561618577}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796561618577}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796561708628}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561708629}
+{"layer":"tactician","gs":1028,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796561708629}
+{"event":"skill_start","skill":"shore","trigger":"skill_failed","t":1796561708629}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796561798682}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561798683}
+{"layer":"tactician","gs":1118,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796561798683}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796561798683}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":35.5,"t":1796561834185}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561834186}
+{"layer":"tactician","gs":1153,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796561834186}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796561834186}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":39.0,"t":1796561873276}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561873277}
+{"layer":"tactician","gs":1192,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796561873277}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796561873277}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796561963349}
+{"event":"gene","detail":"learned.gate off: closed","t":1796561963350}
+{"layer":"tactician","gs":1282,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796561963350}
+{"event":"skill_start","skill":"shore","trigger":"skill_failed","t":1796561963350}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796562053386}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562053387}
+{"layer":"tactician","gs":1372,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796562053387}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796562053387}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":34.5,"t":1796562087945}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562087946}
+{"layer":"tactician","gs":1407,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796562087946}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796562087946}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":40.0,"t":1796562127980}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562127981}
+{"layer":"tactician","gs":1447,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796562127981}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796562127982}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796562218025}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562218026}
+{"layer":"tactician","gs":1537,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["goto surface","craft wooden_sword:1","craft stone_pickaxe:1","explore any"],"choice":"goto surface","x":[1.0,1.0,0.0,0.0,1.0,0.813,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796562218027}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796562218027}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562238100}
+{"layer":"tactician","gs":1557,"brain":"rules","trigger":"heartbeat","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796562238100}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796562238101}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796562238101}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796562328173}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562328174}
+{"layer":"tactician","gs":1647,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796562328174}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796562328174}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":34.5,"t":1796562362749}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562362750}
+{"layer":"tactician","gs":1682,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796562362750}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796562362750}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":35.5,"t":1796562398223}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562398223}
+{"layer":"tactician","gs":1717,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796562398223}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796562398224}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796562488272}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562488273}
+{"layer":"tactician","gs":1807,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796562488273}
+{"event":"skill_start","skill":"shore","trigger":"skill_failed","t":1796562488273}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796562578319}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562578321}
+{"layer":"tactician","gs":1897,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["goto surface","craft wooden_sword:1","craft stone_pickaxe:1","shelter","explore any"],"choice":"goto surface","x":[1.0,1.0,0.0,1.0,1.0,0.813,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796562578321}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796562578321}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"running out of air","seconds":25.65,"t":1796562603985}
+{"event":"reflex","detail":"drowning","t":1796562603985}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562605500}
+{"layer":"tactician","gs":1924,"brain":"rules","trigger":"idle","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796562605500}
+{"event":"skill_start","skill":"explore any","trigger":"idle","t":1796562605500}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":37.0,"t":1796562642522}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562642523}
+{"layer":"tactician","gs":1961,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796562642523}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796562642523}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796562732678}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562732679}
+{"layer":"tactician","gs":2051,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["goto surface","craft wooden_sword:1","craft stone_pickaxe:1","shelter","explore any"],"choice":"goto surface","x":[1.0,1.0,0.0,1.0,1.0,0.813,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796562732679}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796562732679}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562752735}
+{"layer":"tactician","gs":2071,"brain":"rules","trigger":"heartbeat","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796562752736}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796562752736}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796562752736}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796562842891}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562842892}
+{"layer":"tactician","gs":2161,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796562842892}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796562842892}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":38.0,"t":1796562880970}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562880971}
+{"layer":"tactician","gs":2199,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796562880971}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796562880971}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":34.5,"t":1796562915715}
+{"event":"gene","detail":"learned.gate off: closed","t":1796562915716}
+{"layer":"tactician","gs":2234,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796562915716}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796562915716}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796563005991}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563005992}
+{"layer":"tactician","gs":2324,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796563005992}
+{"event":"skill_start","skill":"shore","trigger":"skill_failed","t":1796563005992}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796563096169}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563096170}
+{"layer":"tactician","gs":2414,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563096170}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796563096170}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":38.5,"t":1796563134737}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563134737}
+{"layer":"tactician","gs":2453,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563134738}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796563134738}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":33.0,"t":1796563167785}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563167785}
+{"layer":"tactician","gs":2486,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796563167785}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796563167785}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796563257866}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563257867}
+{"layer":"tactician","gs":2576,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["goto surface","craft wooden_sword:1","craft stone_pickaxe:1","explore any"],"choice":"goto surface","x":[1.0,1.0,0.0,0.0,1.0,0.813,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563257867}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796563257867}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563277964}
+{"layer":"tactician","gs":2596,"brain":"rules","trigger":"heartbeat","goal":"stone_tools","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.781,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796563277964}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796563277964}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796563277964}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796563368058}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563368059}
+{"layer":"tactician","gs":2686,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["goto surface","craft wooden_sword:1","craft stone_pickaxe:1","explore any"],"choice":"goto surface","x":[1.0,1.0,0.0,0.0,1.0,0.797,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563368059}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796563368059}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563451355}
+{"layer":"tactician","gs":2769,"brain":"rules","trigger":"mob_near","goal":"stone_tools","options":["attack spider","goto surface","craft stone_pickaxe:1","pickup","explore any"],"choice":"attack spider","x":[1.0,1.0,0.0,0.0,1.0,0.984,0.0,0.0,0.2,0.0,0.0,0.0,0.188,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.371,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack spider"],"t":1796563451355}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose attack spider","seconds":83.15,"t":1796563451355}
+{"event":"skill_start","skill":"attack spider","trigger":"mob_near","t":1796563451355}
+{"event":"skill_end","skill":"attack spider","ok":false,"code":"UNREACHABLE","detail":"lost sight of the spider","seconds":5.05,"t":1796563456538}
+{"layer":"tactician","gs":2774,"brain":"rules","trigger":"skill_failed","goal":"stone_tools","options":["attack spider","goto surface","craft stone_pickaxe:1","explore any"],"choice":"attack spider","x":[1.0,1.0,0.0,0.0,1.0,1.031,0.0,0.0,0.2,0.0,0.0,0.0,0.188,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.279,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack spider"],"t":1796563456538}
+{"event":"skill_start","skill":"attack spider","trigger":"skill_failed","t":1796563456538}
+{"event":"skill_end","skill":"attack spider","ok":true,"detail":"killed the spider","seconds":12.6,"t":1796563470478}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563470478}
+{"layer":"tactician","gs":2787,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["craft wooden_sword:1","craft stone_pickaxe:1","explore any"],"choice":"craft wooden_sword:1","x":[1.0,1.0,0.0,0.0,0.0,1.047,0.0,0.0,0.2,0.0,0.0,0.0,0.188,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563470479}
+{"event":"skill_start","skill":"craft wooden_sword:1","trigger":"skill_done","t":1796563470479}
+{"event":"skill_end","skill":"craft wooden_sword:1","ok":true,"detail":"crafted 1 wooden_sword","seconds":0.85,"t":1796563471619}
+{"layer":"tactician","gs":2787,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["pickup stations","collect log:9","explore log"],"choice":"pickup stations","x":[1.0,1.0,0.0,0.0,0.0,1.047,0.0,0.0,0.2,0.2,0.0,0.0,0.063,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563471620}
+{"event":"plan","detail":"1 stone_pickaxe (plain) (0.4 min)","t":1796563471620}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796563471620}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"picked up 1 stacks","seconds":4.2,"t":1796563478377}
+{"layer":"tactician","gs":2792,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["attack pig","collect log:9","pickup","explore log"],"choice":"attack pig","x":[1.0,1.0,0.0,0.0,0.0,1.047,0.0,0.0,0.2,0.2,0.0,0.0,0.063,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563478378}
+{"event":"skill_start","skill":"attack pig","trigger":"skill_done","t":1796563478379}
+{"event":"skill_end","skill":"attack pig","ok":true,"detail":"killed the pig","seconds":6.35,"t":1796563488457}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563488459}
+{"layer":"tactician","gs":2798,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["attack pig","collect log:9","explore log"],"choice":"attack pig","x":[1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.2,0.2,0.0,0.0,0.063,1.0,0.0,0.0,0.0,0.0,0.188,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563488459}
+{"event":"skill_start","skill":"attack pig","trigger":"skill_done","t":1796563488459}
+{"event":"skill_end","skill":"attack pig","ok":true,"detail":"killed the pig","seconds":14.05,"t":1796563508869}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563508870}
+{"layer":"tactician","gs":2812,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["attack pig","collect log:9","explore log"],"choice":"attack pig","x":[1.0,1.0,0.0,0.0,0.0,1.016,0.0,0.0,0.2,0.2,0.0,0.0,0.063,1.0,0.0,0.0,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563508870}
+{"event":"skill_start","skill":"attack pig","trigger":"skill_done","t":1796563508870}
+{"event":"skill_end","skill":"attack pig","ok":true,"detail":"killed the pig","seconds":10.55,"t":1796563522396}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563522397}
+{"layer":"tactician","gs":2823,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["collect log:9","explore log"],"choice":"collect log:9","x":[1.0,1.0,0.0,0.0,0.0,1.031,0.0,0.0,0.2,0.2,0.0,0.0,0.063,1.0,0.0,0.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563522397}
+{"event":"skill_start","skill":"collect log:9","trigger":"skill_done","t":1796563522398}
+{"event":"skill_end","skill":"collect log:9","ok":true,"detail":"collected 9 log (seen blocks)","seconds":40.15,"t":1796563567895}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563567895}
+{"layer":"tactician","gs":2863,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["craft planks:4","pickup","explore any"],"choice":"craft planks:4","x":[1.0,0.95,0.0,0.0,1.0,1.094,0.0,0.0,0.2,0.2,0.0,0.563,0.063,1.0,0.0,0.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563567896}
+{"event":"plan","detail":"1 stone_pickaxe (plain) (0.2 min)","t":1796563567896}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796563567896}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796563568304}
+{"layer":"tactician","gs":2863,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["craft stick:4","explore any"],"choice":"craft stick:4","x":[1.0,0.95,0.0,0.0,1.0,1.094,0.0,0.0,0.2,0.2,0.0,0.5,0.313,1.0,0.0,0.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563568305}
+{"event":"plan","detail":"1 stone_pickaxe (plain) (0.1 min)","t":1796563568305}
+{"event":"skill_start","skill":"craft stick:4","trigger":"skill_done","t":1796563568305}
+{"event":"skill_end","skill":"craft stick:4","ok":true,"detail":"crafted 4 stick","seconds":0.45,"t":1796563568758}
+{"layer":"tactician","gs":2864,"brain":"rules","trigger":"skill_done","goal":"stone_tools","options":["craft stone_pickaxe:1","explore any"],"choice":"craft stone_pickaxe:1","x":[1.0,0.95,0.0,0.0,1.0,1.094,0.0,0.0,0.2,0.2,0.0,0.5,0.188,1.0,0.0,0.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.077,0.0,0.154,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563568759}
+{"event":"skill_start","skill":"craft stone_pickaxe:1","trigger":"skill_done","t":1796563568759}
+{"event":"milestone","detail":"2 at 2867 s","t":1796563572520}
+{"layer":"strategist","brain":"rules","choice":"iron_tools","reason":"goal_done","t":1796563572520}
+{"event":"skill_end","skill":"craft stone_pickaxe:1","ok":true,"detail":"crafted 1 stone_pickaxe","seconds":3.1,"t":1796563572583}
+{"event":"gene","detail":"stations.pickup_last off: packing up before craft stone_sword:1","t":1796563572584}
+{"layer":"tactician","gs":2867,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["pickup stations","craft stone_sword:1","collect raw_iron:13","explore any"],"choice":"pickup stations","x":[1.0,0.95,0.0,0.0,1.0,1.047,0.0,0.0,0.4,0.2,0.0,0.5,0.188,1.0,0.0,0.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563572584}
+{"event":"plan","detail":"1 iron_pickaxe (plain) (2.9 min)","t":1796563572584}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796563572584}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"picked up 1 stacks","seconds":4.3,"t":1796563576940}
+{"layer":"tactician","gs":2871,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["craft stone_sword:1","collect raw_iron:13","pickup","explore any"],"choice":"craft stone_sword:1","x":[1.0,0.95,0.0,0.0,1.0,1.047,0.0,0.0,0.4,0.2,0.0,0.5,0.188,1.0,0.0,0.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563576941}
+{"event":"skill_start","skill":"craft stone_sword:1","trigger":"skill_done","t":1796563576941}
+{"event":"skill_end","skill":"craft stone_sword:1","ok":true,"detail":"crafted 1 stone_sword","seconds":0.85,"t":1796563577923}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563577924}
+{"layer":"tactician","gs":2872,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["pickup stations","collect raw_iron:13","explore any"],"choice":"pickup stations","x":[1.0,0.95,0.0,0.0,1.0,1.047,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563577924}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796563577924}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"picked up 2 stacks","seconds":5.85,"t":1796563584068}
+{"layer":"tactician","gs":2878,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["collect raw_iron:13","pickup","explore any"],"choice":"collect raw_iron:13","x":[1.0,0.95,0.0,0.0,1.0,1.063,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563584069}
+{"event":"skill_start","skill":"collect raw_iron:13","trigger":"skill_done","t":1796563584069}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563687952}
+{"layer":"tactician","gs":2978,"brain":"rules","trigger":"heartbeat","goal":"iron_tools","options":["shore"],"choice":"shore","x":[1.0,0.85,0.0,0.0,1.0,0.094,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.375,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796563687952}
+{"event":"plan","detail":"1 iron_pickaxe (plain) (0.6 min)","t":1796563687952}
+{"event":"skill_end","skill":"collect raw_iron:13","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":100.25,"t":1796563687953}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796563687953}
+{"event":"skill_end","skill":"shore","ok":true,"detail":"reached dry ground with room to work","seconds":0.5,"t":1796563688739}
+{"layer":"tactician","gs":2978,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["collect coal:6","craft furnace:1","explore any"],"choice":"collect coal:6","x":[1.0,0.85,0.0,0.0,1.0,0.094,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.375,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563688740}
+{"event":"skill_start","skill":"collect coal:6","trigger":"skill_done","t":1796563688740}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563709841}
+{"layer":"tactician","gs":2998,"brain":"rules","trigger":"heartbeat","goal":"iron_tools","options":["shore"],"choice":"shore","x":[1.0,0.85,0.0,1.0,1.0,0.078,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.375,0.063,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796563709841}
+{"event":"skill_end","skill":"collect coal:6","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796563709841}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796563709841}
+{"event":"skill_end","skill":"shore","ok":true,"detail":"reached dry ground with room to work","seconds":1.0,"t":1796563710911}
+{"layer":"tactician","gs":2999,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["collect coal:6","craft furnace:1","shelter","explore any"],"choice":"collect coal:6","x":[1.0,0.85,0.0,1.0,1.0,0.094,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.375,0.063,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563710912}
+{"event":"skill_start","skill":"collect coal:6","trigger":"skill_done","t":1796563710912}
+{"event":"skill_end","skill":"collect coal:6","ok":true,"detail":"collected 6 coal (seen blocks)","seconds":57.75,"t":1796563768866}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563768867}
+{"layer":"tactician","gs":3057,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["eat","craft furnace:1","craft torch:8","pickup","shelter","explore any"],"choice":"eat","x":[1.0,0.7,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.375,0.438,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["eat"],"t":1796563768867}
+{"event":"skill_start","skill":"eat","trigger":"skill_done","t":1796563768867}
+{"event":"skill_end","skill":"eat","ok":true,"detail":"ate porkchop","seconds":1.85,"t":1796563770730}
+{"layer":"tactician","gs":3059,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["craft torch:8","craft furnace:1","shelter","explore any"],"choice":"craft torch:8","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.375,0.438,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563770731}
+{"event":"skill_start","skill":"craft torch:8","trigger":"skill_done","t":1796563770731}
+{"event":"skill_end","skill":"craft torch:8","ok":true,"detail":"crafted 8 torch","seconds":0.85,"t":1796563771573}
+{"layer":"tactician","gs":3060,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["craft furnace:1","shelter","explore any"],"choice":"craft furnace:1","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.375,0.313,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563771574}
+{"event":"skill_start","skill":"craft furnace:1","trigger":"skill_done","t":1796563771574}
+{"event":"skill_end","skill":"craft furnace:1","ok":true,"detail":"crafted 1 furnace","seconds":0.85,"t":1796563772644}
+{"layer":"tactician","gs":3061,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["smelt cooked_porkchop:6","smelt iron_ingot:6","shelter","explore any"],"choice":"smelt cooked_porkchop:6","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.375,0.313,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563772645}
+{"event":"skill_start","skill":"smelt cooked_porkchop:6","trigger":"skill_done","t":1796563772645}
+{"event":"skill_end","skill":"smelt cooked_porkchop:6","ok":true,"detail":"loaded 6 to smelt into cooked_porkchop; working nearby meanwhile","seconds":0.5,"t":1796563773198}
+{"event":"gene","detail":"smelt.own_furnace off: the furnace is cooking another load; iron_ingot needs its own","t":1796563773199}
+{"layer":"tactician","gs":3061,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["smelt cooked_porkchop:6","smelt iron_ingot:6","shelter","explore any"],"choice":"smelt cooked_porkchop:6","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.375,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.154,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563773199}
+{"event":"skill_start","skill":"smelt cooked_porkchop:6","trigger":"skill_done","t":1796563773199}
+{"event":"milestone","detail":"3 at 3108 s","t":1796563823825}
+{"event":"skill_end","skill":"smelt cooked_porkchop:6","ok":true,"detail":"smelted 6 cooked_porkchop","seconds":55.0,"t":1796563833238}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563833239}
+{"layer":"tactician","gs":3116,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["smelt iron_ingot:6","shelter","explore any"],"choice":"smelt iron_ingot:6","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.375,0.25,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563833239}
+{"event":"skill_start","skill":"smelt iron_ingot:6","trigger":"skill_done","t":1796563833239}
+{"event":"skill_end","skill":"smelt iron_ingot:6","ok":true,"detail":"loaded 6 to smelt into iron_ingot; working nearby meanwhile","seconds":0.5,"t":1796563833763}
+{"layer":"tactician","gs":3117,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["pickup stations","collect coal:6","collect coal:5","shelter","explore any"],"choice":"pickup stations","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.0,0.188,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563833764}
+{"event":"plan","detail":"1 iron_pickaxe (plain) (3.0 min)","t":1796563833764}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796563833764}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"nothing left to pick up","seconds":4.15,"t":1796563837926}
+{"layer":"tactician","gs":3121,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["collect coal:6","collect coal:5","shelter","explore any"],"choice":"collect coal:6","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.0,0.188,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563837926}
+{"event":"skill_start","skill":"collect coal:6","trigger":"skill_done","t":1796563837926}
+{"event":"torch","detail":"-17, 36, 36","t":1796563841822}
+{"event":"skill_end","skill":"collect coal:6","ok":true,"detail":"collected 6 coal (seen blocks)","seconds":14.05,"t":1796563852556}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563852557}
+{"layer":"tactician","gs":3135,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["smelt iron_ingot:6","shelter","explore any"],"choice":"smelt iron_ingot:6","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.375,0.563,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563852558}
+{"event":"plan","detail":"1 iron_pickaxe (plain) (0.6 min)","t":1796563852558}
+{"event":"skill_start","skill":"smelt iron_ingot:6","trigger":"skill_done","t":1796563852558}
+{"event":"skill_end","skill":"smelt iron_ingot:6","ok":true,"detail":"loaded 6 to smelt into iron_ingot; working nearby meanwhile","seconds":0.75,"t":1796563853310}
+{"layer":"tactician","gs":3136,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["collect coal:1","shelter","explore any"],"choice":"collect coal:1","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.0,0.438,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563853310}
+{"event":"plan","detail":"1 iron_pickaxe (plain) (3.0 min)","t":1796563853310}
+{"event":"skill_start","skill":"collect coal:1","trigger":"skill_done","t":1796563853310}
+{"event":"skill_end","skill":"collect coal:1","ok":true,"detail":"collected 1 coal (seen blocks)","seconds":1.75,"t":1796563855119}
+{"layer":"tactician","gs":3137,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["collect flint:1","pickup","shelter","explore gravel,water"],"choice":"collect flint:1","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.0,0.5,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563855120}
+{"event":"skill_start","skill":"collect flint:1","trigger":"skill_done","t":1796563855122}
+{"event":"skill_end","skill":"collect flint:1","ok":false,"code":"NO_ROOM","detail":"no free flat spot beside us for the gravel","seconds":11.45,"t":1796563866556}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563866557}
+{"layer":"tactician","gs":3149,"brain":"rules","trigger":"skill_failed","goal":"iron_tools","options":["collect flint:1","shelter","explore gravel,water"],"choice":"collect flint:1","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.0,0.5,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563866557}
+{"event":"skill_start","skill":"collect flint:1","trigger":"skill_failed","t":1796563866557}
+{"event":"skill_end","skill":"collect flint:1","ok":false,"code":"NO_ROOM","detail":"no free flat spot beside us for the gravel","seconds":6.1,"t":1796563872661}
+{"layer":"tactician","gs":3155,"brain":"rules","trigger":"skill_failed","goal":"iron_tools","options":["collect flint:1","shelter","explore gravel,water"],"choice":"collect flint:1","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.0,0.5,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563872662}
+{"event":"skill_start","skill":"collect flint:1","trigger":"skill_failed","t":1796563872662}
+{"event":"skill_end","skill":"collect flint:1","ok":false,"code":"NO_ROOM","detail":"no free flat spot beside us for the gravel","seconds":6.1,"t":1796563878753}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563878753}
+{"layer":"tactician","gs":3161,"brain":"rules","trigger":"skill_failed","goal":"iron_tools","options":["shelter","explore gravel,water"],"choice":"shelter","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.0,0.0,0.5,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563878754}
+{"event":"skill_start","skill":"shelter","trigger":"skill_failed","t":1796563878755}
+{"event":"skill_end","skill":"shelter","ok":false,"code":"USE_FAILED","detail":"couldn\u0027t dig down","seconds":30.05,"t":1796563908807}
+{"event":"gene","detail":"learned.gate off: closed","t":1796563908808}
+{"layer":"tactician","gs":3191,"brain":"rules","trigger":"skill_failed","goal":"iron_tools","options":["smelt iron_ingot:4","shelter","explore any"],"choice":"smelt iron_ingot:4","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.125,0.25,0.563,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563908808}
+{"event":"plan","detail":"1 iron_pickaxe (plain) (0.3 min)","t":1796563908808}
+{"event":"skill_start","skill":"smelt iron_ingot:4","trigger":"skill_failed","t":1796563908808}
+{"event":"skill_end","skill":"smelt iron_ingot:4","ok":true,"detail":"loaded 4 to smelt into iron_ingot; working nearby meanwhile","seconds":1.75,"t":1796563910570}
+{"layer":"tactician","gs":3193,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["collect coal:1","pickup","shelter","explore any"],"choice":"collect coal:1","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.125,0.0,0.438,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563910571}
+{"event":"plan","detail":"1 iron_pickaxe (plain) (1.1 min)","t":1796563910571}
+{"event":"skill_start","skill":"collect coal:1","trigger":"skill_done","t":1796563910571}
+{"event":"skill_end","skill":"collect coal:1","ok":true,"detail":"collected 1 coal (seen blocks)","seconds":4.85,"t":1796563915513}
+{"layer":"tactician","gs":3198,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["pickup","shelter","explore gravel,water"],"choice":"pickup","x":[1.0,0.85,0.0,1.0,1.0,0.578,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.125,0.0,0.5,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563915514}
+{"event":"skill_start","skill":"pickup","trigger":"skill_done","t":1796563915514}
+{"event":"skill_end","skill":"pickup","ok":true,"detail":"picked up 2 stacks","seconds":1.75,"t":1796563917402}
+{"layer":"tactician","gs":3200,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["pickup","shelter","explore gravel,water"],"choice":"pickup","x":[1.0,0.85,0.0,1.0,1.0,0.594,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.125,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563917403}
+{"event":"skill_start","skill":"pickup","trigger":"skill_done","t":1796563917403}
+{"event":"skill_end","skill":"pickup","ok":true,"detail":"nothing left to pick up","seconds":0.05,"t":1796563917451}
+{"layer":"tactician","gs":3200,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["pickup","shelter","explore gravel,water"],"choice":"pickup","x":[1.0,0.85,0.0,1.0,1.0,0.594,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.125,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563917452}
+{"event":"skill_start","skill":"pickup","trigger":"skill_done","t":1796563917452}
+{"event":"skill_end","skill":"pickup","ok":true,"detail":"nothing left to pick up","seconds":0.05,"t":1796563917488}
+{"layer":"tactician","gs":3200,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["shelter","explore gravel,water"],"choice":"shelter","x":[1.0,0.85,0.0,1.0,1.0,0.594,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.125,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796563917488}
+{"event":"skill_start","skill":"shelter","trigger":"skill_done","t":1796563917488}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564099463}
+{"layer":"tactician","gs":3382,"brain":"rules","trigger":"mob_near","goal":"iron_tools","options":["attack bogged","goto surface","smelt iron_ingot:4","shelter","explore any"],"choice":"attack bogged","x":[1.0,0.85,0.0,1.0,1.0,0.547,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.125,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.365,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack bogged"],"t":1796564099463}
+{"event":"skill_end","skill":"shelter","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose attack bogged","seconds":182.0,"t":1796564099463}
+{"event":"skill_start","skill":"attack bogged","trigger":"mob_near","t":1796564099463}
+{"event":"skill_end","skill":"attack bogged","ok":false,"code":"UNREACHABLE","detail":"no sightline to the bogged","seconds":10.55,"t":1796564110325}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564110326}
+{"layer":"tactician","gs":3392,"brain":"rules","trigger":"skill_failed","goal":"iron_tools","options":["goto surface","smelt iron_ingot:4","shelter","explore any"],"choice":"goto surface","x":[1.0,0.85,0.0,1.0,1.0,0.516,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.125,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.138,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564110326}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796564110326}
+{"layer":"reflex","gs":3392,"brain":"rules","trigger":"reflex_fight","goal":"iron_tools","options":["attack bogged","retreat","shelter heal"],"choice":"attack bogged","x":[1.0,0.85,0.0,1.0,1.0,0.516,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.125,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.138,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack bogged","retreat","shelter heal"],"t":1796564110383}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"interrupted by reflex_fight","seconds":0.05,"t":1796564110384}
+{"event":"skill_start","skill":"attack bogged","trigger":"reflex_fight","t":1796564110384}
+{"event":"skill_end","skill":"attack bogged","ok":false,"code":"NOT_FOUND","detail":"no reachable bogged in sight","seconds":0.0,"t":1796564110384}
+{"layer":"tactician","gs":3392,"brain":"rules","trigger":"skill_failed","goal":"iron_tools","options":["goto surface","smelt iron_ingot:4","shelter","explore any"],"choice":"goto surface","x":[1.0,0.85,0.0,1.0,1.0,0.516,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.125,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.138,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564110386}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796564110386}
+{"event":"torch","detail":"-16, 35, 37","t":1796564111788}
+{"event":"torch","detail":"-18, 44, 36","t":1796564117928}
+{"event":"torch","detail":"-18, 51, 35","t":1796564121410}
+{"event":"skill_end","skill":"goto surface","ok":true,"detail":"back under open sky","seconds":15.5,"t":1796564126022}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564126023}
+{"layer":"tactician","gs":3408,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["smelt iron_ingot:4","shelter","explore any"],"choice":"smelt iron_ingot:4","x":[1.0,0.85,0.0,1.0,0.0,0.938,0.0,0.0,0.4,0.4,0.0,0.5,0.188,1.0,0.125,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564126023}
+{"event":"skill_start","skill":"smelt iron_ingot:4","trigger":"skill_done","t":1796564126023}
+{"event":"skill_end","skill":"smelt iron_ingot:4","ok":true,"detail":"smelted 4 iron_ingot","seconds":27.0,"t":1796564153456}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564153457}
+{"layer":"tactician","gs":3435,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["craft stick:4","shelter","explore any"],"choice":"craft stick:4","x":[1.0,0.85,0.0,1.0,1.0,0.578,0.0,0.0,0.0,0.4,0.0,0.5,0.188,1.0,0.375,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564153458}
+{"event":"plan","detail":"1 iron_pickaxe (plain) (0.1 min)","t":1796564153458}
+{"event":"skill_start","skill":"craft stick:4","trigger":"skill_done","t":1796564153458}
+{"event":"skill_end","skill":"craft stick:4","ok":true,"detail":"crafted 4 stick","seconds":0.45,"t":1796564153920}
+{"layer":"tactician","gs":3435,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["craft iron_pickaxe:1","shelter","explore any"],"choice":"craft iron_pickaxe:1","x":[1.0,0.85,0.0,1.0,1.0,0.578,0.0,0.0,0.0,0.4,0.0,0.5,0.063,1.0,0.375,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564153921}
+{"event":"skill_start","skill":"craft iron_pickaxe:1","trigger":"skill_done","t":1796564153921}
+{"event":"skill_end","skill":"craft iron_pickaxe:1","ok":true,"detail":"crafted 1 iron_pickaxe","seconds":0.85,"t":1796564154784}
+{"layer":"tactician","gs":3436,"brain":"rules","trigger":"skill_done","goal":"iron_tools","options":["craft iron_sword:1","craft planks:8","shelter","explore any"],"choice":"craft iron_sword:1","x":[1.0,0.85,0.0,1.0,1.0,0.578,0.0,0.0,0.6,0.4,0.0,0.5,0.063,1.0,0.188,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.231,0.0,0.308,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564154785}
+{"event":"plan","detail":"1 shield (plain) (0.2 min)","t":1796564154785}
+{"event":"skill_start","skill":"craft iron_sword:1","trigger":"skill_done","t":1796564154786}
+{"event":"milestone","detail":"4 at 3437 s","t":1796564155423}
+{"layer":"strategist","brain":"rules","choice":"nether_portal","reason":"goal_done","t":1796564155423}
+{"event":"skill_end","skill":"craft iron_sword:1","ok":true,"detail":"crafted 1 iron_sword","seconds":0.75,"t":1796564155586}
+{"layer":"tactician","gs":3437,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft planks:8","shelter","explore any"],"choice":"craft planks:8","x":[1.0,0.85,0.0,1.0,1.0,0.578,0.0,0.0,0.6,0.6,0.0,0.5,0.063,1.0,0.063,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564155587}
+{"event":"skill_start","skill":"craft planks:8","trigger":"skill_done","t":1796564155587}
+{"event":"skill_end","skill":"craft planks:8","ok":true,"detail":"crafted 8 planks","seconds":0.85,"t":1796564156491}
+{"layer":"tactician","gs":3438,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft shield:1","shelter","explore any"],"choice":"craft shield:1","x":[1.0,0.85,0.0,1.0,1.0,0.578,0.0,0.0,0.6,0.6,0.0,0.375,0.563,1.0,0.063,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564156492}
+{"event":"skill_start","skill":"craft shield:1","trigger":"skill_done","t":1796564156492}
+{"event":"skill_end","skill":"craft shield:1","ok":true,"detail":"crafted 1 shield","seconds":0.75,"t":1796564157316}
+{"layer":"tactician","gs":3438,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","equip shield","collect raw_iron:7","shelter","explore any"],"choice":"pickup stations","x":[1.0,0.85,0.0,1.0,1.0,0.578,0.0,0.0,0.6,0.6,1.0,0.375,0.188,1.0,0.0,0.0,0.625,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564157317}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796564157317}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"picked up 1 stacks","seconds":5.55,"t":1796564163512}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564163513}
+{"layer":"tactician","gs":3444,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["equip shield","collect raw_iron:7","pickup","shelter","explore any"],"choice":"equip shield","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.6,0.6,1.0,0.375,0.188,1.0,0.0,0.0,0.688,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564163513}
+{"event":"skill_start","skill":"equip shield","trigger":"skill_done","t":1796564163514}
+{"event":"skill_end","skill":"equip shield","ok":true,"detail":"shield in off hand","seconds":0.05,"t":1796564163566}
+{"layer":"tactician","gs":3444,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:7","pickup","shelter","explore any"],"choice":"collect raw_iron:7","x":[1.0,0.85,0.0,1.0,1.0,0.563,0.0,0.0,0.6,0.6,1.0,0.375,0.188,1.0,0.0,0.0,0.688,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564163567}
+{"event":"skill_start","skill":"collect raw_iron:7","trigger":"skill_done","t":1796564163567}
+{"layer":"tactician","gs":3450,"brain":"rules","trigger":"mob_near","goal":"nether_portal","options":["attack bogged","collect raw_iron:7","shelter","explore any"],"choice":"attack bogged","x":[1.0,0.85,0.0,1.0,1.0,0.5,0.0,0.0,0.6,0.6,1.0,0.375,0.188,1.0,0.0,0.0,0.688,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.254,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack bogged"],"t":1796564170508}
+{"event":"skill_end","skill":"collect raw_iron:7","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose attack bogged","seconds":6.15,"t":1796564170508}
+{"event":"skill_start","skill":"attack bogged","trigger":"mob_near","t":1796564170509}
+{"event":"guard","detail":"skeleton at 4","t":1796564170556}
+{"layer":"tactician","gs":3452,"brain":"rules","trigger":"hurt","goal":"nether_portal","options":["attack bogged","shore"],"choice":"attack bogged","x":[0.8,0.85,0.0,1.0,1.0,0.484,0.0,0.0,0.6,0.6,1.0,0.375,0.188,1.0,0.0,0.0,0.688,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.182,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack bogged","shore"],"t":1796564172737}
+{"event":"guard","detail":"skeleton at 13","t":1796564174254}
+{"event":"skill_end","skill":"attack bogged","ok":true,"detail":"killed the bogged","seconds":5.45,"t":1796564177497}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564177497}
+{"layer":"tactician","gs":3456,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["attack bogged","eat","collect raw_iron:7","shelter","explore any"],"choice":"attack bogged","x":[0.7,0.85,0.0,1.0,1.0,0.484,0.0,0.0,0.6,0.6,1.0,0.375,0.188,1.0,0.0,0.0,0.688,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.605,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack bogged","eat"],"t":1796564177497}
+{"event":"skill_start","skill":"attack bogged","trigger":"skill_done","t":1796564177497}
+{"event":"guard","detail":"skeleton at 6","t":1796564178722}
+{"layer":"tactician","gs":3459,"brain":"rules","trigger":"hurt","goal":"nether_portal","options":["attack bogged","collect raw_iron:7","shelter","explore any"],"choice":"attack bogged","x":[0.5,0.85,0.0,1.0,1.0,0.469,0.0,0.0,0.6,0.6,1.0,0.375,0.188,1.0,0.0,0.0,0.688,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.157,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack bogged"],"t":1796564181108}
+{"event":"skill_end","skill":"attack bogged","ok":true,"detail":"killed the bogged","seconds":6.8,"t":1796564185474}
+{"layer":"tactician","gs":3462,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["eat","collect raw_iron:7","shelter","explore any"],"choice":"eat","x":[0.4,0.85,0.0,1.0,1.0,0.453,0.0,0.0,0.6,0.6,1.0,0.375,0.188,1.0,0.0,0.0,0.688,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["eat"],"t":1796564185475}
+{"event":"skill_start","skill":"eat","trigger":"skill_done","t":1796564185475}
+{"event":"skill_end","skill":"eat","ok":true,"detail":"ate cooked_porkchop","seconds":1.85,"t":1796564187319}
+{"layer":"tactician","gs":3464,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:7","shelter","explore any"],"choice":"collect raw_iron:7","x":[0.4,1.0,0.0,1.0,1.0,0.453,0.0,0.0,0.6,0.6,1.0,0.375,0.188,1.0,0.0,0.0,0.688,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564187319}
+{"event":"skill_start","skill":"collect raw_iron:7","trigger":"skill_done","t":1796564187319}
+{"event":"torch","detail":"-28, 30, 52","t":1796564190901}
+{"event":"torch","detail":"-28, 30, 52","t":1796564192531}
+{"event":"torch","detail":"-21, 31, 48","t":1796564196160}
+{"event":"torch","detail":"-13, 32, 48","t":1796564199685}
+{"event":"torch","detail":"-13, 28, 55","t":1796564205803}
+{"event":"torch","detail":"-13, 26, 55","t":1796564207312}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564208468}
+{"layer":"tactician","gs":3484,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["eat","craft stick:4","collect raw_iron:5","explore any"],"choice":"eat","x":[0.95,0.85,0.0,0.0,1.0,0.391,0.0,0.0,0.6,0.6,1.0,0.375,0.188,1.0,0.0,0.125,0.688,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["eat"],"t":1796564208468}
+{"event":"skill_end","skill":"collect raw_iron:7","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose eat","seconds":20.05,"t":1796564208468}
+{"event":"skill_start","skill":"eat","trigger":"heartbeat","t":1796564208468}
+{"event":"skill_end","skill":"eat","ok":true,"detail":"ate cooked_porkchop","seconds":1.8,"t":1796564210271}
+{"layer":"tactician","gs":3486,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft stick:4","collect raw_iron:5","explore any"],"choice":"craft stick:4","x":[0.95,1.0,0.0,0.0,1.0,0.391,0.0,0.0,0.6,0.6,1.0,0.375,0.188,1.0,0.0,0.125,0.688,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564210271}
+{"event":"skill_start","skill":"craft stick:4","trigger":"skill_done","t":1796564210272}
+{"event":"skill_end","skill":"craft stick:4","ok":true,"detail":"crafted 4 stick","seconds":0.45,"t":1796564210722}
+{"layer":"tactician","gs":3487,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft torch:8","collect raw_iron:5","explore any"],"choice":"craft torch:8","x":[1.0,1.0,0.0,0.0,1.0,0.391,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.125,0.688,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564210723}
+{"event":"skill_start","skill":"craft torch:8","trigger":"skill_done","t":1796564210723}
+{"event":"skill_end","skill":"craft torch:8","ok":true,"detail":"crafted 8 torch","seconds":0.85,"t":1796564211575}
+{"layer":"tactician","gs":3487,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:5","explore any"],"choice":"collect raw_iron:5","x":[1.0,1.0,0.0,0.0,1.0,0.391,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.125,0.563,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564211575}
+{"event":"skill_start","skill":"collect raw_iron:5","trigger":"skill_done","t":1796564211575}
+{"event":"torch","detail":"-13, 25, 55","t":1796564211860}
+{"event":"torch","detail":"-13, 23, 55","t":1796564213362}
+{"event":"torch","detail":"-13, 21, 55","t":1796564214860}
+{"event":"torch","detail":"-13, 19, 55","t":1796564216356}
+{"event":"torch","detail":"-13, 18, 55","t":1796564217849}
+{"event":"torch","detail":"-10, 12, 58","t":1796564231477}
+{"event":"torch","detail":"-11, 5, 60","t":1796564243890}
+{"event":"skill_end","skill":"collect raw_iron:5","ok":true,"detail":"collected 5 raw_iron (seen blocks)","seconds":38.2,"t":1796564251083}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564251084}
+{"layer":"tactician","gs":3526,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["smelt iron_ingot:7","pickup","explore any"],"choice":"smelt iron_ingot:7","x":[1.0,1.0,0.0,0.0,1.0,0.078,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.438,0.563,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564251084}
+{"event":"skill_start","skill":"smelt iron_ingot:7","trigger":"skill_done","t":1796564251085}
+{"event":"skill_end","skill":"smelt iron_ingot:7","ok":true,"detail":"loaded 7 to smelt into iron_ingot; working nearby meanwhile","seconds":0.75,"t":1796564251850}
+{"layer":"tactician","gs":3526,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect flint:1","explore gravel,water"],"choice":"collect flint:1","x":[1.0,1.0,0.0,0.0,1.0,0.063,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.5,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564251851}
+{"event":"skill_start","skill":"collect flint:1","trigger":"skill_done","t":1796564251851}
+{"event":"skill_end","skill":"collect flint:1","ok":false,"code":"NO_ROOM","detail":"no free flat spot beside us for the gravel","seconds":6.1,"t":1796564257952}
+{"layer":"tactician","gs":3532,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["collect flint:1","explore gravel,water"],"choice":"collect flint:1","x":[1.0,1.0,0.0,0.0,1.0,0.063,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.5,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564257953}
+{"event":"skill_start","skill":"collect flint:1","trigger":"skill_failed","t":1796564257953}
+{"event":"skill_end","skill":"collect flint:1","ok":false,"code":"NO_ROOM","detail":"no free flat spot beside us for the gravel","seconds":6.1,"t":1796564264056}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564264057}
+{"layer":"tactician","gs":3539,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["explore gravel,water"],"choice":"explore gravel,water","x":[1.0,1.0,0.0,0.0,1.0,0.063,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.5,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564264057}
+{"event":"skill_start","skill":"explore gravel,water","trigger":"skill_failed","t":1796564264057}
+{"event":"skill_end","skill":"explore gravel,water","ok":false,"code":"ALREADY_DONE","detail":"already see gravel","seconds":0.05,"t":1796564264109}
+{"layer":"tactician","gs":3539,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["explore gravel,water"],"choice":"explore gravel,water","x":[1.0,1.0,0.0,0.0,1.0,0.063,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.5,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564264109}
+{"event":"skill_start","skill":"explore gravel,water","trigger":"skill_failed","t":1796564264109}
+{"event":"skill_end","skill":"explore gravel,water","ok":false,"code":"ALREADY_DONE","detail":"already see gravel","seconds":0.05,"t":1796564264160}
+{"layer":"tactician","gs":3539,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["explore gravel,water"],"choice":"explore gravel,water","x":[1.0,1.0,0.0,0.0,1.0,0.063,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.5,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564264160}
+{"event":"skill_start","skill":"explore gravel,water","trigger":"skill_failed","t":1796564264160}
+{"event":"skill_end","skill":"explore gravel,water","ok":false,"code":"ALREADY_DONE","detail":"already see gravel","seconds":0.05,"t":1796564264211}
+{"layer":"tactician","gs":3539,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.063,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.5,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564264212}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796564264212}
+{"event":"torch","detail":"0, 1, 85","t":1796564271808}
+{"event":"torch","detail":"-17, -1, 97","t":1796564275954}
+{"event":"torch","detail":"-17, -2, 97","t":1796564277556}
+{"event":"torch","detail":"-17, -4, 97","t":1796564279070}
+{"event":"torch","detail":"25, -13, 107","t":1796564290664}
+{"event":"torch","detail":"57, -10, 118","t":1796564307154}
+{"event":"torch","detail":"57, -7, 126","t":1796564322151}
+{"event":"torch","detail":"72, -5, 134","t":1796564343324}
+{"event":"torch","detail":"77, -1, 136","t":1796564346315}
+{"event":"torch","detail":"81, 4, 139","t":1796564349808}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"explored 120 blocks","seconds":88.5,"t":1796564353407}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564353407}
+{"layer":"tactician","gs":3627,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft torch:8","smelt iron_ingot:7","pickup","explore any"],"choice":"craft torch:8","x":[1.0,1.0,0.0,0.0,1.0,0.094,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.5,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564353407}
+{"event":"skill_start","skill":"craft torch:8","trigger":"skill_done","t":1796564353408}
+{"event":"skill_end","skill":"craft torch:8","ok":true,"detail":"crafted 8 torch","seconds":0.85,"t":1796564354251}
+{"layer":"tactician","gs":3628,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["smelt iron_ingot:7","explore any"],"choice":"smelt iron_ingot:7","x":[1.0,1.0,0.0,0.0,1.0,0.094,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.375,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564354252}
+{"event":"skill_start","skill":"smelt iron_ingot:7","trigger":"skill_done","t":1796564354252}
+{"event":"skill_end","skill":"smelt iron_ingot:7","ok":true,"detail":"smelted 7 iron_ingot","seconds":51.0,"t":1796564411250}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564411251}
+{"layer":"tactician","gs":3679,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft bucket:1","explore any"],"choice":"craft bucket:1","x":[1.0,1.0,0.0,0.0,1.0,0.047,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.438,0.0,0.375,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564411251}
+{"event":"skill_start","skill":"craft bucket:1","trigger":"skill_done","t":1796564411251}
+{"event":"skill_end","skill":"craft bucket:1","ok":true,"detail":"crafted 1 bucket","seconds":0.85,"t":1796564412097}
+{"layer":"tactician","gs":3680,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","collect raw_iron:4","explore any"],"choice":"pickup stations","x":[1.0,1.0,0.0,0.0,1.0,0.047,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.25,0.0,0.375,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564412098}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796564412098}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"picked up 1 stacks","seconds":5.6,"t":1796564417698}
+{"layer":"tactician","gs":3685,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:4","pickup","explore any"],"choice":"collect raw_iron:4","x":[1.0,1.0,0.0,0.0,1.0,0.047,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.25,0.0,0.375,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564417698}
+{"event":"skill_start","skill":"collect raw_iron:4","trigger":"skill_done","t":1796564417699}
+{"event":"torch","detail":"-4, 6, 57","t":1796564425863}
+{"event":"skill_end","skill":"collect raw_iron:4","ok":true,"detail":"collected 4 raw_iron (seen blocks)","seconds":19.45,"t":1796564438258}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564438258}
+{"layer":"tactician","gs":3705,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["smelt iron_ingot:4","pickup","explore any"],"choice":"smelt iron_ingot:4","x":[1.0,1.0,0.0,0.0,1.0,0.109,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.25,0.25,0.375,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564438259}
+{"event":"skill_start","skill":"smelt iron_ingot:4","trigger":"skill_done","t":1796564438259}
+{"event":"skill_end","skill":"smelt iron_ingot:4","ok":true,"detail":"loaded 4 to smelt into iron_ingot; working nearby meanwhile","seconds":0.5,"t":1796564438756}
+{"layer":"tactician","gs":3705,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect coal:3","explore any"],"choice":"collect coal:3","x":[1.0,1.0,0.0,0.0,1.0,0.109,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.25,0.0,0.313,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564438757}
+{"event":"skill_start","skill":"collect coal:3","trigger":"skill_done","t":1796564438757}
+{"event":"skill_end","skill":"collect coal:3","ok":true,"detail":"collected 3 coal (seen blocks)","seconds":9.8,"t":1796564448560}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564448561}
+{"layer":"tactician","gs":3715,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.078,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.25,0.0,0.5,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796564448561}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796564448561}
+{"event":"skill_end","skill":"shore","ok":true,"detail":"reached dry ground with room to work","seconds":1.0,"t":1796564449545}
+{"layer":"tactician","gs":3716,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect flint:1","explore gravel,water"],"choice":"collect flint:1","x":[1.0,1.0,0.0,0.0,1.0,0.094,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.25,0.0,0.5,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564449546}
+{"event":"skill_start","skill":"collect flint:1","trigger":"skill_done","t":1796564449546}
+{"event":"skill_end","skill":"collect flint:1","ok":true,"detail":"flint after 6 gravel breaks","seconds":10.8,"t":1796564460368}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564460368}
+{"layer":"tactician","gs":3727,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["smelt iron_ingot:4","pickup","explore any"],"choice":"smelt iron_ingot:4","x":[1.0,1.0,0.0,0.0,1.0,0.094,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.25,0.0,0.5,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564460369}
+{"event":"skill_start","skill":"smelt iron_ingot:4","trigger":"skill_done","t":1796564460369}
+{"event":"skill_end","skill":"smelt iron_ingot:4","ok":true,"detail":"smelted 4 iron_ingot","seconds":18.0,"t":1796564479609}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564479610}
+{"layer":"tactician","gs":3745,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft iron_chestplate:1","explore any"],"choice":"craft iron_chestplate:1","x":[1.0,1.0,0.0,0.0,1.0,0.109,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.5,0.0,0.5,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564479610}
+{"event":"skill_start","skill":"craft iron_chestplate:1","trigger":"skill_done","t":1796564479610}
+{"event":"skill_end","skill":"craft iron_chestplate:1","ok":true,"detail":"crafted 1 iron_chestplate","seconds":0.85,"t":1796564480470}
+{"layer":"tactician","gs":3746,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","equip armor","collect raw_iron:5","explore any"],"choice":"pickup stations","x":[1.0,1.0,0.0,0.0,1.0,0.109,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.5,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564480470}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796564480470}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"picked up 1 stacks","seconds":5.65,"t":1796564486366}
+{"layer":"tactician","gs":3752,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["equip armor","collect raw_iron:5","pickup","explore any"],"choice":"equip armor","x":[1.0,1.0,0.0,0.0,1.0,0.094,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.5,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564486368}
+{"event":"skill_start","skill":"equip armor","trigger":"skill_done","t":1796564486368}
+{"event":"skill_end","skill":"equip armor","ok":true,"detail":"wearing the best armor","seconds":0.4,"t":1796564486819}
+{"layer":"tactician","gs":3752,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:5","explore any"],"choice":"collect raw_iron:5","x":[1.0,1.0,0.3,0.0,1.0,0.094,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.5,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564486822}
+{"event":"skill_start","skill":"collect raw_iron:5","trigger":"skill_done","t":1796564486822}
+{"event":"skill_end","skill":"collect raw_iron:5","ok":true,"detail":"collected 5 raw_iron (seen blocks)","seconds":8.9,"t":1796564496321}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564496322}
+{"layer":"tactician","gs":3761,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["smelt iron_ingot:5","pickup","explore any"],"choice":"smelt iron_ingot:5","x":[1.0,1.0,0.3,0.0,1.0,0.031,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.313,0.5,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564496322}
+{"event":"skill_start","skill":"smelt iron_ingot:5","trigger":"skill_done","t":1796564496322}
+{"event":"skill_end","skill":"smelt iron_ingot:5","ok":true,"detail":"loaded 5 to smelt into iron_ingot; working nearby meanwhile","seconds":0.5,"t":1796564496823}
+{"layer":"tactician","gs":3761,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect coal:1","explore any"],"choice":"collect coal:1","x":[1.0,1.0,0.3,0.0,1.0,0.031,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.438,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564496824}
+{"event":"skill_start","skill":"collect coal:1","trigger":"skill_done","t":1796564496824}
+{"event":"stuck","detail":"collect coal:1 at -7, 5, 52","t":1796564513097}
+{"event":"skill_end","skill":"collect coal:1","ok":false,"code":"STUCK","detail":"stuck: stayed inside 2.0 blocks for 12 s","seconds":16.3,"t":1796564513100}
+{"event":"skill_start","skill":"unstuck","trigger":"reflex_stuck","t":1796564513101}
+{"event":"skill_end","skill":"unstuck","ok":true,"detail":"got out (walk)","seconds":4.3,"t":1796564517898}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564517898}
+{"layer":"tactician","gs":3782,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.3,0.0,1.0,0.078,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.438,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796564517898}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796564517899}
+{"event":"skill_end","skill":"shore","ok":true,"detail":"reached dry ground with room to work","seconds":1.0,"t":1796564519179}
+{"layer":"tactician","gs":3783,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect coal:1","explore any"],"choice":"collect coal:1","x":[1.0,1.0,0.3,0.0,1.0,0.094,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.438,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564519180}
+{"event":"skill_start","skill":"collect coal:1","trigger":"skill_done","t":1796564519180}
+{"event":"torch","detail":"1, 5, 50","t":1796564525197}
+{"event":"torch","detail":"-4, 8, 44","t":1796564528207}
+{"event":"torch","detail":"-14, 9, 26","t":1796564532701}
+{"event":"torch","detail":"-18, 11, 20","t":1796564534698}
+{"event":"torch","detail":"-23, 13, 14","t":1796564536707}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564538211}
+{"layer":"tactician","gs":3800,"brain":"rules","trigger":"mob_near","goal":"nether_portal","options":["attack zombie","smelt iron_ingot:5","explore any"],"choice":"attack zombie","x":[1.0,1.0,0.3,0.0,1.0,0.25,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.438,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.25,0.473,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack zombie"],"t":1796564538211}
+{"event":"skill_end","skill":"collect coal:1","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose attack zombie","seconds":17.2,"t":1796564538211}
+{"event":"skill_start","skill":"attack zombie","trigger":"mob_near","t":1796564538211}
+{"event":"skill_end","skill":"attack zombie","ok":true,"detail":"killed the zombie","seconds":5.65,"t":1796564543906}
+{"layer":"tactician","gs":3806,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft planks:4","smelt iron_ingot:5","explore any"],"choice":"craft planks:4","x":[1.0,1.0,0.3,0.0,1.0,0.234,0.0,0.0,0.6,0.6,1.0,0.375,0.063,1.0,0.0,0.0,0.438,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564543907}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796564543908}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796564544346}
+{"layer":"tactician","gs":3806,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft stick:4","smelt iron_ingot:5","explore any"],"choice":"craft stick:4","x":[1.0,1.0,0.3,0.0,1.0,0.234,0.0,0.0,0.6,0.6,1.0,0.313,0.313,1.0,0.0,0.0,0.438,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564544346}
+{"event":"skill_start","skill":"craft stick:4","trigger":"skill_done","t":1796564544347}
+{"event":"skill_end","skill":"craft stick:4","ok":true,"detail":"crafted 4 stick","seconds":0.45,"t":1796564544795}
+{"layer":"tactician","gs":3807,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft torch:8","smelt iron_ingot:5","explore any"],"choice":"craft torch:8","x":[1.0,1.0,0.3,0.0,1.0,0.234,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.0,0.438,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564544795}
+{"event":"skill_start","skill":"craft torch:8","trigger":"skill_done","t":1796564544796}
+{"event":"skill_end","skill":"craft torch:8","ok":true,"detail":"crafted 8 torch","seconds":0.85,"t":1796564545646}
+{"layer":"tactician","gs":3808,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["smelt iron_ingot:5","explore any"],"choice":"smelt iron_ingot:5","x":[1.0,1.0,0.3,0.0,1.0,0.234,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.0,0.313,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564545647}
+{"event":"skill_start","skill":"smelt iron_ingot:5","trigger":"skill_done","t":1796564545647}
+{"event":"skill_end","skill":"smelt iron_ingot:5","ok":true,"detail":"smelted 5 iron_ingot","seconds":19.0,"t":1796564564650}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564564651}
+{"layer":"tactician","gs":3827,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft iron_helmet:1","explore any"],"choice":"craft iron_helmet:1","x":[1.0,0.95,0.3,0.0,1.0,0.047,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.313,0.0,0.313,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564564651}
+{"event":"skill_start","skill":"craft iron_helmet:1","trigger":"skill_done","t":1796564564652}
+{"event":"skill_end","skill":"craft iron_helmet:1","ok":true,"detail":"crafted 1 iron_helmet","seconds":0.9,"t":1796564565565}
+{"layer":"tactician","gs":3827,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","equip armor","collect raw_iron:4","explore any"],"choice":"pickup stations","x":[1.0,0.95,0.3,0.0,1.0,0.047,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.0,0.313,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564565565}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796564565565}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"picked up 2 stacks","seconds":5.85,"t":1796564571401}
+{"layer":"tactician","gs":3833,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["equip armor","collect raw_iron:4","pickup","explore any"],"choice":"equip armor","x":[1.0,0.95,0.3,0.0,1.0,0.031,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.0,0.313,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564571402}
+{"event":"skill_start","skill":"equip armor","trigger":"skill_done","t":1796564571402}
+{"event":"skill_end","skill":"equip armor","ok":true,"detail":"wearing the best armor","seconds":0.4,"t":1796564571809}
+{"layer":"tactician","gs":3834,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:4","explore any"],"choice":"collect raw_iron:4","x":[1.0,0.95,0.4,0.0,1.0,0.031,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.0,0.313,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564571810}
+{"event":"skill_start","skill":"collect raw_iron:4","trigger":"skill_done","t":1796564571810}
+{"event":"torch","detail":"-15, -1, 98","t":1796564589258}
+{"event":"torch","detail":"-15, -3, 98","t":1796564590763}
+{"event":"tidy","detail":"threw out a stack of junk","t":1796564604762}
+{"event":"skill_end","skill":"collect raw_iron:4","ok":true,"detail":"collected 4 raw_iron (seen blocks)","seconds":67.5,"t":1796564641067}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564641068}
+{"layer":"tactician","gs":3901,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["smelt iron_ingot:4","pickup","explore any"],"choice":"smelt iron_ingot:4","x":[1.0,0.9,0.4,0.0,1.0,-0.047,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.25,0.313,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564641068}
+{"event":"skill_start","skill":"smelt iron_ingot:4","trigger":"skill_done","t":1796564641068}
+{"event":"skill_end","skill":"smelt iron_ingot:4","ok":true,"detail":"loaded 4 to smelt into iron_ingot; working nearby meanwhile","seconds":0.5,"t":1796564641545}
+{"layer":"tactician","gs":3902,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["smelt iron_ingot:4","explore any"],"choice":"smelt iron_ingot:4","x":[1.0,0.9,0.4,0.0,1.0,-0.047,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.0,0.25,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564641546}
+{"event":"skill_start","skill":"smelt iron_ingot:4","trigger":"skill_done","t":1796564641546}
+{"event":"skill_end","skill":"smelt iron_ingot:4","ok":true,"detail":"smelted 4 iron_ingot","seconds":40.0,"t":1796564682069}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564682070}
+{"layer":"tactician","gs":3942,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft iron_boots:1","explore any"],"choice":"craft iron_boots:1","x":[1.0,0.9,0.4,0.0,1.0,-0.047,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.25,0.0,0.25,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564682070}
+{"event":"skill_start","skill":"craft iron_boots:1","trigger":"skill_done","t":1796564682071}
+{"event":"skill_end","skill":"craft iron_boots:1","ok":true,"detail":"crafted 1 iron_boots","seconds":1.15,"t":1796564683212}
+{"layer":"tactician","gs":3943,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","equip armor","collect raw_iron:4","explore any"],"choice":"pickup stations","x":[1.0,0.9,0.4,0.0,1.0,-0.047,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.0,0.25,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564683213}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796564683213}
+{"event":"torch","detail":"-19, -3, 104","t":1796564684550}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"nothing left to pick up","seconds":5.4,"t":1796564688663}
+{"layer":"tactician","gs":3948,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["equip armor","collect raw_iron:4","explore any"],"choice":"equip armor","x":[1.0,0.9,0.4,0.0,1.0,-0.047,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.0,0.25,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564688663}
+{"event":"skill_start","skill":"equip armor","trigger":"skill_done","t":1796564688664}
+{"event":"skill_end","skill":"equip armor","ok":true,"detail":"wearing the best armor","seconds":0.4,"t":1796564689043}
+{"layer":"tactician","gs":3949,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:4","pickup","explore any"],"choice":"collect raw_iron:4","x":[1.0,0.9,0.5,0.0,1.0,-0.047,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.0,0.25,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564689044}
+{"event":"skill_start","skill":"collect raw_iron:4","trigger":"skill_done","t":1796564689044}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564747217}
+{"layer":"tactician","gs":4006,"brain":"rules","trigger":"hurt","goal":"nether_portal","options":["eat","smelt iron_ingot:3","explore any"],"choice":"eat","x":[0.8,0.85,0.5,0.0,1.0,0.047,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.188,0.25,0.25,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["eat"],"t":1796564747218}
+{"event":"skill_end","skill":"collect raw_iron:4","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose eat","seconds":57.6,"t":1796564747218}
+{"event":"skill_start","skill":"eat","trigger":"hurt","t":1796564747218}
+{"event":"skill_end","skill":"eat","ok":true,"detail":"ate cooked_porkchop","seconds":1.8,"t":1796564749012}
+{"layer":"tactician","gs":4008,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["smelt iron_ingot:3","explore any"],"choice":"smelt iron_ingot:3","x":[0.8,1.0,0.5,0.0,1.0,0.047,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.188,0.25,0.188,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564749012}
+{"event":"skill_start","skill":"smelt iron_ingot:3","trigger":"skill_done","t":1796564749012}
+{"event":"skill_end","skill":"smelt iron_ingot:3","ok":true,"detail":"smelted 3 iron_ingot","seconds":31.0,"t":1796564780007}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564780007}
+{"layer":"tactician","gs":4039,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft flint_and_steel:1","explore any"],"choice":"craft flint_and_steel:1","x":[1.0,1.0,0.5,0.0,1.0,0.047,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.188,0.0,0.188,0.188,0.0,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564780007}
+{"event":"skill_start","skill":"craft flint_and_steel:1","trigger":"skill_done","t":1796564780008}
+{"event":"skill_end","skill":"craft flint_and_steel:1","ok":true,"detail":"crafted 1 flint_and_steel","seconds":0.45,"t":1796564780452}
+{"layer":"tactician","gs":4039,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","collect raw_iron:1","explore any"],"choice":"pickup stations","x":[1.0,1.0,0.5,0.0,1.0,0.047,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.125,0.0,0.188,0.188,0.0,0.5,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.0,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564780453}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796564780453}
+{"event":"checkpoint","detail":"flint_and_steel","t":1796564780604}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"picked up 1 stacks","seconds":1.5,"t":1796564781955}
+{"layer":"tactician","gs":4041,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:1","pickup","explore any"],"choice":"collect raw_iron:1","x":[1.0,1.0,0.5,0.0,1.0,0.031,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.125,0.0,0.188,0.188,0.0,0.5,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.167,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564781957}
+{"event":"skill_start","skill":"collect raw_iron:1","trigger":"skill_done","t":1796564781957}
+{"event":"tidy","detail":"threw out a stack of junk","t":1796564786131}
+{"event":"tidy","detail":"threw out a stack of junk","t":1796564788119}
+{"event":"skill_end","skill":"collect raw_iron:1","ok":true,"detail":"collected 1 raw_iron (seen blocks)","seconds":20.8,"t":1796564804274}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564804274}
+{"layer":"tactician","gs":4062,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["smelt iron_ingot:1","pickup","explore any"],"choice":"smelt iron_ingot:1","x":[1.0,1.0,0.5,0.0,1.0,-0.016,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.125,0.063,0.188,0.188,0.0,0.5,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.167,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564804274}
+{"event":"skill_start","skill":"smelt iron_ingot:1","trigger":"skill_done","t":1796564804275}
+{"event":"skill_end","skill":"smelt iron_ingot:1","ok":true,"detail":"smelted 1 iron_ingot","seconds":9.0,"t":1796564814995}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564814996}
+{"layer":"tactician","gs":4071,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft bucket:1","pickup","explore any"],"choice":"craft bucket:1","x":[1.0,1.0,0.5,0.0,1.0,-0.016,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.188,0.0,0.125,0.188,0.0,0.5,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.167,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564814996}
+{"event":"skill_start","skill":"craft bucket:1","trigger":"skill_done","t":1796564814997}
+{"event":"checkpoint","detail":"two_buckets","t":1796564815849}
+{"event":"skill_end","skill":"craft bucket:1","ok":true,"detail":"crafted 1 bucket","seconds":0.85,"t":1796564815849}
+{"layer":"tactician","gs":4072,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","fill_bucket water","explore water"],"choice":"pickup stations","x":[1.0,1.0,0.5,0.0,1.0,-0.016,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.0,0.125,0.188,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564815850}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796564815850}
+{"event":"tidy","detail":"threw out a stack of junk","t":1796564821537}
+{"event":"tidy","detail":"threw out a stack of junk","t":1796564824120}
+{"event":"tidy","detail":"threw out a stack of junk","t":1796564826354}
+{"event":"stuck","detail":"pickup stations at -19, -1, 97","t":1796564842564}
+{"event":"skill_end","skill":"pickup stations","ok":false,"code":"STUCK","detail":"stuck: stayed inside 2.0 blocks for 12 s","seconds":24.0,"t":1796564842564}
+{"event":"skill_start","skill":"unstuck","trigger":"reflex_stuck","t":1796564842564}
+{"event":"skill_end","skill":"unstuck","ok":true,"detail":"got out (walk)","seconds":3.0,"t":1796564846055}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564846056}
+{"layer":"tactician","gs":4099,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["fill_bucket water","explore water"],"choice":"fill_bucket water","x":[1.0,1.0,0.5,0.0,1.0,0.016,0.0,0.0,0.6,0.6,1.0,0.313,0.188,1.0,0.0,0.0,0.125,0.188,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564846056}
+{"event":"skill_start","skill":"fill_bucket water","trigger":"skill_done","t":1796564846058}
+{"event":"skill_end","skill":"fill_bucket water","ok":false,"code":"INTERRUPTED","detail":"running out of air","seconds":8.8,"t":1796564855008}
+{"event":"reflex","detail":"drowning","t":1796564855008}
+{"event":"reflex","detail":"drowning","t":1796564856491}
+{"event":"reflex","detail":"drowning","t":1796564858006}
+{"event":"reflex","detail":"drowning","t":1796564859496}
+{"event":"reflex","detail":"drowning","t":1796564861004}
+{"event":"reflex","detail":"drowning","t":1796564862527}
+{"event":"reflex","detail":"drowning","t":1796564864056}
+{"event":"reflex","detail":"drowning","t":1796564865576}
+{"event":"reflex","detail":"drowning","t":1796564867064}
+{"event":"reflex","detail":"drowning","t":1796564868541}
+{"event":"reflex","detail":"drowning","t":1796564870052}
+{"event":"reflex","detail":"drowning","t":1796564871569}
+{"event":"reflex","detail":"drowning","t":1796564873056}
+{"event":"death","detail":"drown","t":1796564873923}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564877328}
+{"layer":"tactician","gs":4129,"brain":"rules","trigger":"idle","goal":"nether_portal","options":["collect log:3","explore log"],"choice":"collect log:3","x":[1.0,1.0,0.0,0.0,0.0,1.063,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564877328}
+{"event":"skill_start","skill":"collect log:3","trigger":"idle","t":1796564877329}
+{"event":"skill_end","skill":"collect log:3","ok":true,"detail":"collected 3 log (seen blocks)","seconds":15.9,"t":1796564897264}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564897265}
+{"layer":"tactician","gs":4145,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft planks:4","pickup","shelter","explore any"],"choice":"craft planks:4","x":[1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.188,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564897265}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796564897265}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796564897705}
+{"layer":"tactician","gs":4146,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft stick:4","shelter","explore any"],"choice":"craft stick:4","x":[1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.125,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564897706}
+{"event":"skill_start","skill":"craft stick:4","trigger":"skill_done","t":1796564897706}
+{"event":"skill_end","skill":"craft stick:4","ok":true,"detail":"crafted 4 stick","seconds":0.45,"t":1796564898160}
+{"layer":"tactician","gs":4146,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft planks:4","shelter","explore any"],"choice":"craft planks:4","x":[1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.125,0.125,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564898160}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796564898161}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796564898592}
+{"layer":"tactician","gs":4147,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft crafting_table:1","shelter","explore any"],"choice":"craft crafting_table:1","x":[1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.063,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564898592}
+{"event":"skill_start","skill":"craft crafting_table:1","trigger":"skill_done","t":1796564898593}
+{"event":"skill_end","skill":"craft crafting_table:1","ok":true,"detail":"crafted 1 crafting_table","seconds":0.45,"t":1796564899041}
+{"layer":"tactician","gs":4147,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft planks:4","shelter","explore any"],"choice":"craft planks:4","x":[1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.063,0.125,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564899042}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796564899042}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796564899507}
+{"layer":"tactician","gs":4147,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft wooden_pickaxe:1","shelter","explore any"],"choice":"craft wooden_pickaxe:1","x":[1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564899508}
+{"event":"skill_start","skill":"craft wooden_pickaxe:1","trigger":"skill_done","t":1796564899508}
+{"event":"skill_end","skill":"craft wooden_pickaxe:1","ok":true,"detail":"crafted 1 wooden_pickaxe","seconds":0.85,"t":1796564900486}
+{"event":"gene","detail":"stations.pickup_last off: packing up before craft wooden_sword:1","t":1796564900487}
+{"layer":"tactician","gs":4148,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","craft wooden_sword:1","collect stone:13","shelter","explore any"],"choice":"pickup stations","x":[1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564900487}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796564900487}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"picked up 1 stacks","seconds":4.55,"t":1796564905112}
+{"layer":"tactician","gs":4153,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft wooden_sword:1","collect stone:13","shelter","explore any"],"choice":"craft wooden_sword:1","x":[1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564905113}
+{"event":"skill_start","skill":"craft wooden_sword:1","trigger":"skill_done","t":1796564905113}
+{"event":"skill_end","skill":"craft wooden_sword:1","ok":true,"detail":"crafted 1 wooden_sword","seconds":0.85,"t":1796564906068}
+{"layer":"tactician","gs":4154,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","collect stone:13","shelter","explore any"],"choice":"pickup stations","x":[1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564906069}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796564906069}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"nothing left to pick up","seconds":4.15,"t":1796564910198}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564910199}
+{"layer":"tactician","gs":4158,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect stone:13","shelter","explore any"],"choice":"collect stone:13","x":[1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796564910199}
+{"event":"skill_start","skill":"collect stone:13","trigger":"skill_done","t":1796564910199}
+{"event":"gene","detail":"learned.gate off: closed","t":1796564931365}
+{"layer":"tactician","gs":4178,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.813,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.281,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796564931365}
+{"event":"skill_end","skill":"collect stone:13","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796564931366}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796564931366}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796565021404}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565021404}
+{"layer":"tactician","gs":4268,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["goto surface","collect coal:6","collect log:9","shelter","explore log"],"choice":"goto surface","x":[1.0,1.0,0.0,1.0,1.0,0.844,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.281,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796565021404}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796565021404}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565041463}
+{"layer":"tactician","gs":4288,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.813,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.281,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796565041463}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796565041463}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796565041464}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796565131491}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565131491}
+{"layer":"tactician","gs":4378,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["goto surface","collect coal:6","collect log:9","shelter","explore log"],"choice":"goto surface","x":[1.0,1.0,0.0,1.0,1.0,0.844,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.281,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796565131492}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796565131492}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"running out of air","seconds":24.4,"t":1796565156003}
+{"event":"reflex","detail":"drowning","t":1796565156003}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565157517}
+{"layer":"tactician","gs":4404,"brain":"rules","trigger":"idle","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.813,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796565157517}
+{"event":"skill_start","skill":"explore any","trigger":"idle","t":1796565157517}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565197597}
+{"layer":"tactician","gs":4444,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.813,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796565197597}
+{"event":"skill_end","skill":"explore any","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":40.1,"t":1796565197597}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796565197597}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796565287644}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565287645}
+{"layer":"tactician","gs":4534,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["goto surface","collect coal:6","collect log:9","shelter","explore log"],"choice":"goto surface","x":[1.0,1.0,0.0,1.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796565287645}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796565287645}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565307712}
+{"layer":"tactician","gs":4554,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.813,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796565307712}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796565307712}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796565307712}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796565397747}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565397748}
+{"layer":"tactician","gs":4644,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["goto surface","collect coal:6","collect log:9","shelter","explore log"],"choice":"goto surface","x":[1.0,1.0,0.0,1.0,1.0,0.844,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796565397748}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796565397748}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"running out of air","seconds":25.55,"t":1796565423351}
+{"event":"reflex","detail":"drowning","t":1796565423351}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565424840}
+{"layer":"tactician","gs":4671,"brain":"rules","trigger":"idle","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.813,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796565424840}
+{"event":"skill_start","skill":"explore any","trigger":"idle","t":1796565424840}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":32.0,"t":1796565456887}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565456888}
+{"layer":"tactician","gs":4703,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796565456888}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796565456888}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565477034}
+{"layer":"tactician","gs":4723,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.813,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796565477034}
+{"event":"skill_end","skill":"explore any","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796565477035}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796565477035}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796565567252}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565567253}
+{"layer":"tactician","gs":4813,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["goto surface","collect coal:6","collect log:9","explore log"],"choice":"goto surface","x":[1.0,1.0,0.0,0.0,1.0,0.844,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796565567253}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796565567253}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565587405}
+{"layer":"tactician","gs":4833,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.813,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796565587405}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796565587406}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796565587406}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796565677605}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565677606}
+{"layer":"tactician","gs":4923,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796565677606}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796565677606}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":42.0,"t":1796565719931}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565719931}
+{"layer":"tactician","gs":4965,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796565719931}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796565719932}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565740067}
+{"layer":"tactician","gs":4986,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796565740067}
+{"event":"skill_end","skill":"explore any","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796565740067}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796565740067}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796565830296}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565830296}
+{"layer":"tactician","gs":5076,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796565830296}
+{"event":"skill_start","skill":"shore","trigger":"skill_failed","t":1796565830296}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796565920432}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565920433}
+{"layer":"tactician","gs":5166,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796565920433}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796565920433}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":36.0,"t":1796565956507}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565956507}
+{"layer":"tactician","gs":5202,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796565956507}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796565956507}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":36.5,"t":1796565993493}
+{"event":"gene","detail":"learned.gate off: closed","t":1796565993493}
+{"layer":"tactician","gs":5238,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.813,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796565993493}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796565993493}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796566083653}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566083654}
+{"layer":"tactician","gs":5328,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.813,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796566083654}
+{"event":"skill_start","skill":"shore","trigger":"skill_failed","t":1796566083654}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796566173779}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566173780}
+{"layer":"tactician","gs":5418,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566173780}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796566173780}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":49.5,"t":1796566223332}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566223332}
+{"layer":"tactician","gs":5468,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566223332}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796566223332}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566243575}
+{"layer":"tactician","gs":5488,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796566243575}
+{"event":"skill_end","skill":"explore any","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796566243576}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796566243576}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796566333884}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566333885}
+{"layer":"tactician","gs":5578,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["goto surface","collect coal:6","collect log:9","shelter","explore log"],"choice":"goto surface","x":[1.0,1.0,0.0,1.0,1.0,0.844,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566333885}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796566333885}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566353994}
+{"layer":"tactician","gs":5598,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.813,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796566353995}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796566353995}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796566353995}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796566444290}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566444290}
+{"layer":"tactician","gs":5688,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566444290}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796566444291}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"open water ahead; find shore","seconds":41.0,"t":1796566485376}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566485376}
+{"layer":"tactician","gs":5729,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,1.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566485376}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796566485377}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566505693}
+{"layer":"tactician","gs":5749,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,1.0,1.0,0.828,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796566505693}
+{"event":"skill_end","skill":"explore any","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796566505694}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796566505694}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796566595829}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566595830}
+{"layer":"tactician","gs":5839,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["goto surface","collect coal:6","collect log:9","shelter","explore log"],"choice":"goto surface","x":[1.0,1.0,0.0,1.0,1.0,0.844,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566595830}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796566595831}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566616001}
+{"layer":"tactician","gs":5859,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.813,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796566616001}
+{"event":"skill_end","skill":"goto surface","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796566616001}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796566616001}
+{"event":"skill_end","skill":"shore","ok":false,"code":"TIMEOUT","detail":"timed out after 90 s","seconds":90.05,"t":1796566706174}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566706175}
+{"layer":"tactician","gs":5949,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["goto surface","collect coal:6","collect log:9","explore log"],"choice":"goto surface","x":[1.0,1.0,0.0,0.0,1.0,0.844,0.0,0.0,0.2,0.2,0.0,0.0,0.063,0.344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566706175}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_failed","t":1796566706175}
+{"event":"skill_end","skill":"goto surface","ok":true,"detail":"climbed to open sky by stairs","seconds":80.8,"t":1796566787122}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566787123}
+{"layer":"tactician","gs":6030,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect coal:6","collect log:9","explore log"],"choice":"collect coal:6","x":[1.0,1.0,0.0,0.0,0.0,0.969,0.0,0.0,0.2,0.2,0.0,0.0,0.063,1.0,0.0,0.0,0.063,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566787123}
+{"event":"skill_start","skill":"collect coal:6","trigger":"skill_done","t":1796566787123}
+{"event":"skill_end","skill":"collect coal:6","ok":true,"detail":"collected 6 coal (seen blocks)","seconds":26.8,"t":1796566814138}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566814139}
+{"layer":"tactician","gs":6057,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect log:9","pickup","explore log"],"choice":"collect log:9","x":[1.0,1.0,0.0,0.0,1.0,0.859,0.0,0.0,0.2,0.2,0.0,0.0,0.063,1.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566814139}
+{"event":"skill_start","skill":"collect log:9","trigger":"skill_done","t":1796566814140}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566880542}
+{"layer":"tactician","gs":6117,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,0.0,0.969,0.0,0.0,0.2,0.2,0.0,0.0,0.063,1.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796566880542}
+{"event":"skill_end","skill":"collect log:9","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":60.15,"t":1796566880542}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796566880543}
+{"event":"stuck","detail":"shore at -22, 62, 20 in water","t":1796566883978}
+{"event":"skill_end","skill":"shore","ok":false,"code":"STUCK","detail":"stuck: stayed inside 2.0 blocks for 12 s","seconds":2.75,"t":1796566883979}
+{"event":"skill_start","skill":"unstuck","trigger":"reflex_stuck","t":1796566883979}
+{"event":"skill_end","skill":"unstuck","ok":true,"detail":"got out (swim)","seconds":0.9,"t":1796566885051}
+{"layer":"tactician","gs":6121,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect log:9","explore log"],"choice":"collect log:9","x":[1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.2,0.2,0.0,0.0,0.063,1.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566885052}
+{"event":"skill_start","skill":"collect log:9","trigger":"skill_done","t":1796566885053}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566907478}
+{"layer":"tactician","gs":6141,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.984,0.0,0.0,0.2,0.2,0.0,0.188,0.063,1.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796566907478}
+{"event":"skill_end","skill":"collect log:9","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796566907478}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796566907478}
+{"event":"skill_end","skill":"shore","ok":true,"detail":"reached dry ground with room to work","seconds":1.5,"t":1796566908984}
+{"layer":"tactician","gs":6142,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft planks:4","explore any"],"choice":"craft planks:4","x":[1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.2,0.2,0.0,0.188,0.063,1.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566908985}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796566908985}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796566909426}
+{"layer":"tactician","gs":6143,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft stick:4","explore any"],"choice":"craft stick:4","x":[1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.2,0.2,0.0,0.125,0.313,1.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566909427}
+{"event":"skill_start","skill":"craft stick:4","trigger":"skill_done","t":1796566909427}
+{"event":"skill_end","skill":"craft stick:4","ok":true,"detail":"crafted 4 stick","seconds":0.45,"t":1796566909871}
+{"layer":"tactician","gs":6143,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft torch:8","craft planks:4","explore any"],"choice":"craft torch:8","x":[1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.2,0.2,0.0,0.125,0.188,1.0,0.0,0.0,0.438,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566909872}
+{"event":"skill_start","skill":"craft torch:8","trigger":"skill_done","t":1796566909872}
+{"event":"skill_end","skill":"craft torch:8","ok":true,"detail":"crafted 8 torch","seconds":0.85,"t":1796566910734}
+{"layer":"tactician","gs":6144,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft planks:4","explore any"],"choice":"craft planks:4","x":[1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.2,0.2,0.0,0.125,0.188,1.0,0.0,0.0,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566910734}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796566910734}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796566911170}
+{"layer":"tactician","gs":6144,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft crafting_table:1","explore any"],"choice":"craft crafting_table:1","x":[1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.2,0.2,0.0,0.063,0.438,1.0,0.0,0.0,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566911171}
+{"event":"skill_start","skill":"craft crafting_table:1","trigger":"skill_done","t":1796566911171}
+{"event":"skill_end","skill":"craft crafting_table:1","ok":true,"detail":"crafted 1 crafting_table","seconds":0.45,"t":1796566911629}
+{"layer":"tactician","gs":6145,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft stone_pickaxe:1","explore any"],"choice":"craft stone_pickaxe:1","x":[1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.2,0.2,0.0,0.063,0.188,1.0,0.0,0.0,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566911630}
+{"event":"skill_start","skill":"craft stone_pickaxe:1","trigger":"skill_done","t":1796566911630}
+{"event":"skill_end","skill":"craft stone_pickaxe:1","ok":true,"detail":"crafted 1 stone_pickaxe","seconds":0.85,"t":1796566912627}
+{"event":"gene","detail":"stations.pickup_last off: packing up before craft stone_sword:1","t":1796566912628}
+{"layer":"tactician","gs":6146,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","craft stone_sword:1","collect raw_iron:13","explore any"],"choice":"pickup stations","x":[1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.4,0.2,0.0,0.063,0.188,1.0,0.0,0.0,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566912628}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796566912628}
+{"event":"torch","detail":"-20, 64, 24","t":1796566912694}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"picked up 1 stacks","seconds":4.4,"t":1796566917050}
+{"layer":"tactician","gs":6150,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft stone_sword:1","collect raw_iron:13","pickup","explore any"],"choice":"craft stone_sword:1","x":[1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.4,0.2,0.0,0.063,0.188,1.0,0.0,0.0,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566917051}
+{"event":"skill_start","skill":"craft stone_sword:1","trigger":"skill_done","t":1796566917051}
+{"event":"skill_end","skill":"craft stone_sword:1","ok":true,"detail":"crafted 1 stone_sword","seconds":0.85,"t":1796566917988}
+{"event":"gene","detail":"learned.gate off: closed","t":1796566917989}
+{"layer":"tactician","gs":6151,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","collect raw_iron:13","explore any"],"choice":"pickup stations","x":[1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.0,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566917989}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796566917989}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"picked up 1 stacks","seconds":4.6,"t":1796566922590}
+{"layer":"tactician","gs":6155,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:13","pickup","explore any"],"choice":"collect raw_iron:13","x":[1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.0,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796566922591}
+{"event":"skill_start","skill":"collect raw_iron:13","trigger":"skill_done","t":1796566922591}
+{"event":"torch","detail":"-16, 28, 41","t":1796566954377}
+{"event":"torch","detail":"-16, 27, 41","t":1796566955880}
+{"event":"torch","detail":"-16, 26, 41","t":1796566957374}
+{"event":"torch","detail":"-16, 25, 41","t":1796566958870}
+{"event":"torch","detail":"-16, 24, 41","t":1796566960373}
+{"event":"torch","detail":"-16, 23, 41","t":1796566961881}
+{"event":"torch","detail":"-16, 22, 41","t":1796566963374}
+{"event":"torch","detail":"-16, 21, 41","t":1796566964874}
+{"event":"torch","detail":"-16, 20, 41","t":1796566966373}
+{"event":"torch","detail":"-16, 19, 41","t":1796566967877}
+{"event":"torch","detail":"-18, 19, 32","t":1796566995216}
+{"event":"torch","detail":"-25, 13, 7","t":1796567003273}
+{"event":"torch","detail":"-25, 12, 7","t":1796567004772}
+{"event":"torch","detail":"-25, 11, 7","t":1796567006276}
+{"event":"torch","detail":"-25, 10, 7","t":1796567007786}
+{"event":"torch","detail":"-25, 6, 5","t":1796567011271}
+{"event":"skill_end","skill":"collect raw_iron:13","ok":true,"detail":"collected 13 raw_iron","seconds":97.05,"t":1796567020133}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567020133}
+{"layer":"tactician","gs":6252,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft furnace:1","pickup","explore any"],"choice":"craft furnace:1","x":[1.0,1.0,0.0,0.0,1.0,0.063,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.813,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567020133}
+{"event":"skill_start","skill":"craft furnace:1","trigger":"skill_done","t":1796567020134}
+{"event":"skill_end","skill":"craft furnace:1","ok":true,"detail":"crafted 1 furnace","seconds":0.85,"t":1796567020991}
+{"layer":"tactician","gs":6253,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["smelt iron_ingot:13","explore any"],"choice":"smelt iron_ingot:13","x":[1.0,1.0,0.0,0.0,1.0,0.063,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.813,0.313,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567020992}
+{"event":"skill_start","skill":"smelt iron_ingot:13","trigger":"skill_done","t":1796567020992}
+{"event":"skill_end","skill":"smelt iron_ingot:13","ok":true,"detail":"loaded 13 to smelt into iron_ingot; working nearby meanwhile","seconds":0.5,"t":1796567021478}
+{"layer":"tactician","gs":6254,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","collect coal:6","collect coal:5","explore any"],"choice":"pickup stations","x":[1.0,1.0,0.0,0.0,1.0,0.063,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.0,0.188,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567021479}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796567021479}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"nothing left to pick up","seconds":3.9,"t":1796567025374}
+{"layer":"tactician","gs":6258,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect coal:6","collect coal:5","explore any"],"choice":"collect coal:6","x":[1.0,1.0,0.0,0.0,1.0,0.063,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.0,0.188,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567025375}
+{"event":"skill_start","skill":"collect coal:6","trigger":"skill_done","t":1796567025375}
+{"event":"torch","detail":"-25, 11, 7","t":1796567038827}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567067128}
+{"layer":"tactician","gs":6298,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.094,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796567067128}
+{"event":"skill_end","skill":"collect coal:6","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":40.1,"t":1796567067128}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796567067128}
+{"event":"skill_end","skill":"shore","ok":true,"detail":"reached dry ground with room to work","seconds":2.0,"t":1796567069154}
+{"layer":"tactician","gs":6300,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect coal:4","explore any"],"choice":"collect coal:4","x":[1.0,1.0,0.0,0.0,1.0,0.094,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567069155}
+{"event":"skill_start","skill":"collect coal:4","trigger":"skill_done","t":1796567069155}
+{"event":"torch","detail":"-20, 15, 25","t":1796567102480}
+{"event":"torch","detail":"-16, 26, 41","t":1796567111024}
+{"event":"skill_end","skill":"collect coal:4","ok":true,"detail":"collected 4 coal (seen blocks)","seconds":55.35,"t":1796567125990}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567125991}
+{"layer":"tactician","gs":6355,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect flint:1","pickup","explore gravel,water"],"choice":"collect flint:1","x":[1.0,0.9,0.0,0.0,1.0,0.578,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567125991}
+{"event":"skill_start","skill":"collect flint:1","trigger":"skill_done","t":1796567125991}
+{"event":"skill_end","skill":"collect flint:1","ok":false,"code":"NO_ROOM","detail":"no free flat spot beside us for the gravel","seconds":9.35,"t":1796567135317}
+{"layer":"tactician","gs":6365,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["collect flint:1","explore gravel,water"],"choice":"collect flint:1","x":[1.0,0.9,0.0,0.0,1.0,0.609,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567135318}
+{"event":"skill_start","skill":"collect flint:1","trigger":"skill_failed","t":1796567135318}
+{"event":"skill_end","skill":"collect flint:1","ok":false,"code":"NO_ROOM","detail":"no free flat spot beside us for the gravel","seconds":6.1,"t":1796567141419}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567141419}
+{"layer":"tactician","gs":6371,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["explore gravel,water"],"choice":"explore gravel,water","x":[1.0,0.9,0.0,0.0,1.0,0.609,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567141420}
+{"event":"skill_start","skill":"explore gravel,water","trigger":"skill_failed","t":1796567141420}
+{"event":"skill_end","skill":"explore gravel,water","ok":false,"code":"ALREADY_DONE","detail":"already see gravel","seconds":0.05,"t":1796567141490}
+{"layer":"tactician","gs":6371,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["explore gravel,water"],"choice":"explore gravel,water","x":[1.0,0.9,0.0,0.0,1.0,0.609,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567141490}
+{"event":"skill_start","skill":"explore gravel,water","trigger":"skill_failed","t":1796567141490}
+{"event":"skill_end","skill":"explore gravel,water","ok":false,"code":"ALREADY_DONE","detail":"already see gravel","seconds":0.05,"t":1796567141530}
+{"layer":"tactician","gs":6371,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,0.9,0.0,0.0,1.0,0.609,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567141531}
+{"event":"skill_start","skill":"explore any","trigger":"skill_failed","t":1796567141531}
+{"event":"torch","detail":"-18, 51, 35","t":1796567147422}
+{"event":"torch","detail":"-5, 63, 20","t":1796567157814}
+{"event":"torch","detail":"7, 63, 15","t":1796567161289}
+{"event":"torch","detail":"16, 64, 7","t":1796567163793}
+{"event":"torch","detail":"45, 64, -27","t":1796567172984}
+{"event":"skill_end","skill":"explore any","ok":true,"detail":"explored 119 blocks","seconds":37.0,"t":1796567179782}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567179783}
+{"layer":"tactician","gs":6408,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft stick:4","smelt iron_ingot:13","explore any"],"choice":"craft stick:4","x":[1.0,0.75,0.0,0.0,0.0,1.0,0.0,0.0,0.4,0.4,0.0,0.063,0.188,1.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567179783}
+{"event":"skill_start","skill":"craft stick:4","trigger":"skill_done","t":1796567179784}
+{"event":"skill_end","skill":"craft stick:4","ok":true,"detail":"crafted 4 stick","seconds":0.45,"t":1796567180229}
+{"layer":"tactician","gs":6408,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft torch:8","smelt iron_ingot:13","explore any"],"choice":"craft torch:8","x":[1.0,0.75,0.0,0.0,0.0,1.0,0.0,0.0,0.4,0.4,0.0,0.063,0.063,1.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567180230}
+{"event":"skill_start","skill":"craft torch:8","trigger":"skill_done","t":1796567180230}
+{"event":"skill_end","skill":"craft torch:8","ok":true,"detail":"crafted 8 torch","seconds":0.85,"t":1796567181077}
+{"layer":"tactician","gs":6409,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["smelt iron_ingot:13","explore any"],"choice":"smelt iron_ingot:13","x":[1.0,0.75,0.0,0.0,0.0,1.0,0.0,0.0,0.4,0.4,0.0,0.063,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567181078}
+{"event":"skill_start","skill":"smelt iron_ingot:13","trigger":"skill_done","t":1796567181078}
+{"event":"skill_end","skill":"smelt iron_ingot:13","ok":false,"code":"UNREACHABLE","detail":"took too long to reach the furnace","seconds":60.1,"t":1796567241468}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567241469}
+{"layer":"tactician","gs":6469,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,0.65,0.0,0.0,0.0,0.969,0.0,0.0,0.4,0.4,0.0,0.063,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796567241469}
+{"event":"skill_start","skill":"shore","trigger":"skill_failed","t":1796567241470}
+{"event":"skill_end","skill":"shore","ok":true,"detail":"reached dry ground with room to work","seconds":4.5,"t":1796567245981}
+{"layer":"tactician","gs":6474,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:13","explore any"],"choice":"collect raw_iron:13","x":[1.0,0.65,0.0,0.0,0.0,0.984,0.0,0.0,0.4,0.4,0.0,0.063,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567245982}
+{"event":"skill_start","skill":"collect raw_iron:13","trigger":"skill_done","t":1796567245982}
+{"event":"stuck","detail":"collect raw_iron:13 at -4, 62, -6 in water","t":1796567264244}
+{"event":"skill_end","skill":"collect raw_iron:13","ok":false,"code":"STUCK","detail":"stuck: stayed inside 2.0 blocks for 12 s","seconds":18.0,"t":1796567264245}
+{"event":"skill_start","skill":"unstuck","trigger":"reflex_stuck","t":1796567264245}
+{"event":"skill_end","skill":"unstuck","ok":true,"detail":"got out (swim)","seconds":1.05,"t":1796567265468}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567265469}
+{"layer":"tactician","gs":6493,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,0.65,0.0,0.0,0.0,0.969,0.0,0.0,0.4,0.4,0.0,0.063,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796567265469}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796567265469}
+{"event":"skill_end","skill":"shore","ok":true,"detail":"reached dry ground with room to work","seconds":3.5,"t":1796567269786}
+{"layer":"tactician","gs":6496,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:13","explore any"],"choice":"collect raw_iron:13","x":[1.0,0.65,0.0,0.0,0.0,0.984,0.0,0.0,0.4,0.4,0.0,0.063,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567269787}
+{"event":"skill_start","skill":"collect raw_iron:13","trigger":"skill_done","t":1796567269787}
+{"event":"stuck","detail":"collect raw_iron:13 at 2, 62, -10 in water","t":1796567287967}
+{"event":"skill_end","skill":"collect raw_iron:13","ok":false,"code":"STUCK","detail":"stuck: stayed inside 2.0 blocks for 12 s","seconds":12.45,"t":1796567287967}
+{"event":"skill_start","skill":"unstuck","trigger":"reflex_stuck","t":1796567287967}
+{"event":"skill_end","skill":"unstuck","ok":true,"detail":"got out (swim)","seconds":1.05,"t":1796567289295}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567289295}
+{"layer":"tactician","gs":6510,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:13","explore any"],"choice":"collect raw_iron:13","x":[1.0,0.65,0.0,0.0,0.0,0.984,0.0,0.0,0.4,0.4,0.0,0.063,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567289295}
+{"event":"skill_start","skill":"collect raw_iron:13","trigger":"skill_done","t":1796567289296}
+{"event":"torch","detail":"4, 19, -7","t":1796567333218}
+{"event":"skill_end","skill":"collect raw_iron:13","ok":false,"code":"NOT_FOUND","detail":"can\u0027t find any raw_iron nearby","seconds":63.45,"t":1796567353284}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567353285}
+{"layer":"tactician","gs":6573,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["craft planks:4","shelter","explore any"],"choice":"craft planks:4","x":[1.0,0.65,0.0,1.0,1.0,0.281,0.0,0.0,0.0,0.4,0.0,0.063,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567353285}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_failed","t":1796567353285}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796567353730}
+{"layer":"tactician","gs":6574,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft crafting_table:1","shelter","explore any"],"choice":"craft crafting_table:1","x":[1.0,0.65,0.0,1.0,1.0,0.281,0.0,0.0,0.0,0.4,0.0,0.0,0.313,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567353730}
+{"event":"skill_start","skill":"craft crafting_table:1","trigger":"skill_done","t":1796567353730}
+{"event":"skill_end","skill":"craft crafting_table:1","ok":true,"detail":"crafted 1 crafting_table","seconds":0.45,"t":1796567354172}
+{"layer":"tactician","gs":6574,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft stone_pickaxe:1","shelter","explore any"],"choice":"craft stone_pickaxe:1","x":[1.0,0.65,0.0,1.0,1.0,0.281,0.0,0.0,0.0,0.4,0.0,0.0,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567354173}
+{"event":"skill_start","skill":"craft stone_pickaxe:1","trigger":"skill_done","t":1796567354173}
+{"event":"skill_end","skill":"craft stone_pickaxe:1","ok":true,"detail":"crafted 1 stone_pickaxe","seconds":0.85,"t":1796567355031}
+{"layer":"tactician","gs":6575,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","shelter","explore any"],"choice":"pickup stations","x":[1.0,0.65,0.0,1.0,1.0,0.281,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567355032}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796567355032}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"picked up 1 stacks","seconds":4.35,"t":1796567359383}
+{"layer":"tactician","gs":6579,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup","shelter","explore any"],"choice":"pickup","x":[1.0,0.65,0.0,1.0,1.0,0.281,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567359384}
+{"event":"skill_start","skill":"pickup","trigger":"skill_done","t":1796567359384}
+{"event":"skill_end","skill":"pickup","ok":true,"detail":"nothing left to pick up","seconds":0.05,"t":1796567359438}
+{"layer":"tactician","gs":6579,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup","shelter","explore any"],"choice":"pickup","x":[1.0,0.65,0.0,1.0,1.0,0.281,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567359438}
+{"event":"skill_start","skill":"pickup","trigger":"skill_done","t":1796567359438}
+{"event":"skill_end","skill":"pickup","ok":true,"detail":"nothing left to pick up","seconds":0.05,"t":1796567359467}
+{"layer":"tactician","gs":6579,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup","shelter","explore any"],"choice":"pickup","x":[1.0,0.65,0.0,1.0,1.0,0.281,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567359468}
+{"event":"skill_start","skill":"pickup","trigger":"skill_done","t":1796567359468}
+{"event":"skill_end","skill":"pickup","ok":true,"detail":"nothing left to pick up","seconds":0.05,"t":1796567359527}
+{"layer":"tactician","gs":6579,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["shelter","explore any"],"choice":"shelter","x":[1.0,0.65,0.0,1.0,1.0,0.281,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567359527}
+{"event":"skill_start","skill":"shelter","trigger":"skill_done","t":1796567359527}
+{"event":"skill_end","skill":"shelter","ok":false,"code":"USE_FAILED","detail":"couldn\u0027t dig down","seconds":30.05,"t":1796567389632}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567389633}
+{"layer":"tactician","gs":6609,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["shelter","explore any"],"choice":"shelter","x":[1.0,0.65,0.0,1.0,1.0,0.281,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567389633}
+{"event":"skill_start","skill":"shelter","trigger":"skill_failed","t":1796567389633}
+{"event":"skill_end","skill":"shelter","ok":true,"detail":"it\u0027s morning; climbed out","seconds":424.95,"t":1796567814634}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567814635}
+{"layer":"tactician","gs":7034,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["goto surface","collect raw_iron:13","explore any"],"choice":"goto surface","x":[1.0,0.6,0.0,0.0,0.0,0.297,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567814635}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_done","t":1796567814635}
+{"event":"skill_end","skill":"goto surface","ok":true,"detail":"already under open sky","seconds":0.05,"t":1796567814669}
+{"layer":"tactician","gs":7034,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["goto surface","collect raw_iron:13","explore any"],"choice":"goto surface","x":[1.0,0.6,0.0,0.0,0.0,0.297,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567814670}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_done","t":1796567814670}
+{"event":"skill_end","skill":"goto surface","ok":true,"detail":"already under open sky","seconds":0.05,"t":1796567814731}
+{"layer":"tactician","gs":7034,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["goto surface","collect raw_iron:13","explore any"],"choice":"goto surface","x":[1.0,0.6,0.0,0.0,0.0,0.297,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567814732}
+{"event":"skill_start","skill":"goto surface","trigger":"skill_done","t":1796567814732}
+{"event":"skill_end","skill":"goto surface","ok":true,"detail":"already under open sky","seconds":0.05,"t":1796567814765}
+{"layer":"tactician","gs":7035,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["collect raw_iron:13","explore any"],"choice":"collect raw_iron:13","x":[1.0,0.6,0.0,0.0,0.0,0.297,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.0,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567814766}
+{"event":"skill_start","skill":"collect raw_iron:13","trigger":"skill_done","t":1796567814766}
+{"event":"torch","detail":"4, 14, -3","t":1796567816401}
+{"event":"torch","detail":"1, 12, 4","t":1796567821875}
+{"event":"torch","detail":"-3, 14, 9","t":1796567823866}
+{"event":"torch","detail":"-3, 16, 9","t":1796567825358}
+{"event":"torch","detail":"-19, 14, 8","t":1796567829867}
+{"event":"torch","detail":"-22, 8, 6","t":1796567836872}
+{"event":"torch","detail":"-22, 7, 6","t":1796567838372}
+{"event":"torch","detail":"-26, 4, -2","t":1796567860874}
+{"event":"torch","detail":"-32, 4, 6","t":1796567862862}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567866736}
+{"layer":"tactician","gs":7086,"brain":"rules","trigger":"mob_near","goal":"nether_portal","options":["attack zombie","smelt iron_ingot:6","explore any"],"choice":"attack zombie","x":[1.0,0.55,0.0,0.0,1.0,0.094,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.375,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.402,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack zombie"],"t":1796567866737}
+{"event":"skill_end","skill":"collect raw_iron:13","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose attack zombie","seconds":51.85,"t":1796567866737}
+{"event":"skill_start","skill":"attack zombie","trigger":"mob_near","t":1796567866737}
+{"layer":"tactician","gs":7090,"brain":"rules","trigger":"hurt","goal":"nether_portal","options":["retreat","smelt iron_ingot:6","explore any"],"choice":"retreat","x":[0.75,0.5,0.0,0.0,1.0,0.109,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.375,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.074,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["retreat"],"t":1796567871473}
+{"event":"skill_end","skill":"attack zombie","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose retreat","seconds":4.05,"t":1796567871473}
+{"event":"skill_start","skill":"retreat","trigger":"hurt","t":1796567871474}
+{"layer":"reflex","gs":7090,"brain":"rules","trigger":"reflex_fight","goal":"nether_portal","options":["attack zombie","retreat"],"choice":"attack zombie","x":[0.75,0.5,0.0,0.0,1.0,0.109,0.0,0.0,0.4,0.4,0.0,0.0,0.063,1.0,0.0,0.375,0.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.074,0.0,1.0,0.2,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack zombie","retreat"],"t":1796567871546}
+{"event":"skill_end","skill":"retreat","ok":false,"code":"INTERRUPTED","detail":"interrupted by reflex_fight","seconds":0.05,"t":1796567871546}
+{"event":"skill_start","skill":"attack zombie","trigger":"reflex_fight","t":1796567871546}
+{"event":"skill_end","skill":"attack zombie","ok":false,"code":"DIED","detail":"died","seconds":4.75,"t":1796567876281}
+{"event":"death","detail":"mob:zombie","t":1796567876281}
+{"layer":"reflex","gs":7098,"brain":"rules","trigger":"reflex_fight","goal":"nether_portal","options":["attack zombie","retreat"],"choice":"attack zombie","x":[1.0,1.0,0.0,0.0,0.0,0.984,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.058,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack zombie","retreat"],"t":1796567879512}
+{"event":"skill_start","skill":"attack zombie","trigger":"reflex_fight","t":1796567879513}
+{"event":"skill_end","skill":"attack zombie","ok":false,"code":"NOT_FOUND","detail":"no reachable zombie in sight","seconds":0.0,"t":1796567879513}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567879513}
+{"layer":"tactician","gs":7098,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["attack zombie","collect log:3","explore log"],"choice":"attack zombie","x":[1.0,1.0,0.0,0.0,0.0,0.984,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.058,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["attack zombie"],"t":1796567879513}
+{"event":"skill_start","skill":"attack zombie","trigger":"skill_failed","t":1796567879514}
+{"event":"skill_end","skill":"attack zombie","ok":false,"code":"NOT_FOUND","detail":"no reachable zombie in sight","seconds":0.05,"t":1796567879699}
+{"layer":"tactician","gs":7098,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["collect log:3","explore log"],"choice":"collect log:3","x":[1.0,1.0,0.0,0.0,0.0,0.984,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567879699}
+{"event":"skill_start","skill":"collect log:3","trigger":"skill_failed","t":1796567879700}
+{"event":"skill_end","skill":"collect log:3","ok":true,"detail":"collected 3 log (seen blocks)","seconds":17.85,"t":1796567901682}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567901683}
+{"layer":"tactician","gs":7116,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.969,0.0,0.0,0.0,0.0,0.0,0.188,0.0,0.031,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796567901683}
+{"event":"skill_start","skill":"shore","trigger":"skill_done","t":1796567901683}
+{"event":"skill_end","skill":"shore","ok":true,"detail":"reached dry ground with room to work","seconds":3.5,"t":1796567905207}
+{"layer":"tactician","gs":7120,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft planks:4","explore any"],"choice":"craft planks:4","x":[1.0,1.0,0.0,0.0,1.0,0.984,0.0,0.0,0.0,0.0,0.0,0.188,0.0,0.031,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567905208}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796567905208}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796567905688}
+{"layer":"tactician","gs":7120,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft stick:4","explore any"],"choice":"craft stick:4","x":[1.0,1.0,0.0,0.0,1.0,0.984,0.0,0.0,0.0,0.0,0.0,0.125,0.25,0.031,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567905689}
+{"event":"skill_start","skill":"craft stick:4","trigger":"skill_done","t":1796567905689}
+{"event":"skill_end","skill":"craft stick:4","ok":true,"detail":"crafted 4 stick","seconds":0.45,"t":1796567906126}
+{"layer":"tactician","gs":7121,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft planks:4","explore any"],"choice":"craft planks:4","x":[1.0,1.0,0.0,0.0,1.0,0.984,0.0,0.0,0.0,0.0,0.0,0.125,0.125,0.031,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567906127}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796567906127}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796567906583}
+{"layer":"tactician","gs":7121,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft crafting_table:1","explore any"],"choice":"craft crafting_table:1","x":[1.0,1.0,0.0,0.0,1.0,0.984,0.0,0.0,0.0,0.0,0.0,0.063,0.375,0.031,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567906584}
+{"event":"skill_start","skill":"craft crafting_table:1","trigger":"skill_done","t":1796567906584}
+{"event":"skill_end","skill":"craft crafting_table:1","ok":true,"detail":"crafted 1 crafting_table","seconds":0.45,"t":1796567907020}
+{"layer":"tactician","gs":7122,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft planks:4","explore any"],"choice":"craft planks:4","x":[1.0,1.0,0.0,0.0,1.0,0.984,0.0,0.0,0.0,0.0,0.0,0.063,0.125,0.031,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567907020}
+{"event":"skill_start","skill":"craft planks:4","trigger":"skill_done","t":1796567907021}
+{"event":"skill_end","skill":"craft planks:4","ok":true,"detail":"crafted 4 planks","seconds":0.45,"t":1796567907474}
+{"layer":"tactician","gs":7122,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft wooden_pickaxe:1","explore any"],"choice":"craft wooden_pickaxe:1","x":[1.0,1.0,0.0,0.0,1.0,0.984,0.0,0.0,0.0,0.0,0.0,0.0,0.375,0.031,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567907474}
+{"event":"skill_start","skill":"craft wooden_pickaxe:1","trigger":"skill_done","t":1796567907475}
+{"event":"skill_end","skill":"craft wooden_pickaxe:1","ok":true,"detail":"crafted 1 wooden_pickaxe","seconds":0.85,"t":1796567908498}
+{"event":"gene","detail":"stations.pickup_last off: packing up before craft wooden_sword:1","t":1796567908498}
+{"layer":"tactician","gs":7123,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["pickup stations","craft wooden_sword:1","collect stone:13","explore any"],"choice":"pickup stations","x":[1.0,1.0,0.0,0.0,1.0,0.984,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.031,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567908499}
+{"event":"skill_start","skill":"pickup stations","trigger":"skill_done","t":1796567908499}
+{"event":"skill_end","skill":"pickup stations","ok":true,"detail":"nothing left to pick up","seconds":4.15,"t":1796567912662}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567912662}
+{"layer":"tactician","gs":7127,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft wooden_sword:1","collect stone:13","explore any"],"choice":"craft wooden_sword:1","x":[1.0,1.0,0.0,0.0,1.0,0.984,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.031,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567912662}
+{"event":"skill_start","skill":"craft wooden_sword:1","trigger":"skill_done","t":1796567912662}
+{"event":"skill_end","skill":"craft wooden_sword:1","ok":false,"code":"NOT_FOUND","detail":"crafting_table disappeared","seconds":0.3,"t":1796567912960}
+{"layer":"tactician","gs":7127,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["collect stone:13","pickup","explore any"],"choice":"collect stone:13","x":[1.0,1.0,0.0,0.0,1.0,0.984,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.031,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567912960}
+{"event":"skill_start","skill":"collect stone:13","trigger":"skill_failed","t":1796567912960}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567933060}
+{"layer":"tactician","gs":7147,"brain":"rules","trigger":"heartbeat","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.891,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.219,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796567933060}
+{"event":"skill_end","skill":"collect stone:13","ok":false,"code":"INTERRUPTED","detail":"interrupted: brain chose shore","seconds":20.05,"t":1796567933060}
+{"event":"skill_start","skill":"shore","trigger":"heartbeat","t":1796567933061}
+{"event":"stuck","detail":"shore at -20, 57, 16 in water","t":1796567941387}
+{"event":"skill_end","skill":"shore","ok":false,"code":"STUCK","detail":"stuck: stayed inside 2.0 blocks for 12 s","seconds":8.3,"t":1796567941387}
+{"event":"skill_start","skill":"unstuck","trigger":"reflex_stuck","t":1796567941387}
+{"event":"skill_end","skill":"unstuck","ok":true,"detail":"got out (walk)","seconds":12.0,"t":1796567953672}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567953673}
+{"layer":"tactician","gs":7168,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["craft wooden_sword:1","craft stone_pickaxe:1","explore any"],"choice":"craft wooden_sword:1","x":[1.0,1.0,0.0,0.0,1.0,0.906,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.219,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567953673}
+{"event":"skill_start","skill":"craft wooden_sword:1","trigger":"skill_done","t":1796567953673}
+{"event":"skill_end","skill":"craft wooden_sword:1","ok":false,"code":"NO_ROOM","detail":"no room to place a crafting_table","seconds":0.1,"t":1796567953778}
+{"layer":"tactician","gs":7168,"brain":"rules","trigger":"skill_failed","goal":"nether_portal","options":["shore"],"choice":"shore","x":[1.0,1.0,0.0,0.0,1.0,0.906,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.219,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"urgent":["shore"],"t":1796567953778}
+{"event":"skill_start","skill":"shore","trigger":"skill_failed","t":1796567953778}
+{"event":"stuck","detail":"shore at -20, 58, 16","t":1796567971861}
+{"event":"skill_end","skill":"shore","ok":false,"code":"STUCK","detail":"stuck: stayed inside 2.0 blocks for 12 s","seconds":17.9,"t":1796567971862}
+{"event":"skill_start","skill":"unstuck","trigger":"reflex_stuck","t":1796567971862}
+{"event":"skill_end","skill":"unstuck","ok":true,"detail":"got out (walk)","seconds":6.05,"t":1796567978197}
+{"event":"gene","detail":"learned.gate off: closed","t":1796567978197}
+{"layer":"tactician","gs":7192,"brain":"rules","trigger":"skill_done","goal":"nether_portal","options":["explore any"],"choice":"explore any","x":[1.0,1.0,0.0,0.0,1.0,0.906,0.0,0.0,0.2,0.0,0.0,0.0,0.188,0.219,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.4,0.308,0.333,0.538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"idx":0,"prop":1.0,"t":1796567978198}
+{"event":"skill_start","skill":"explore any","trigger":"skill_done","t":1796567978198}
+{"event":"skill_end","skill":"explore any","ok":false,"code":"INTERRUPTED","detail":"test finished","seconds":8.2,"t":1796567986517}
+{"event":"autopilot_off","detail":"test finished","t":1796567986518}
