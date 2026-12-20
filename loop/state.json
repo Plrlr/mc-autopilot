@@ -2718,7 +2718,7 @@
   "2026-12-17": 6,
   "2026-12-18": 4,
   "2026-12-19": 5,
-  "2026-12-20": 3
+  "2026-12-20": 4
  },
  "evolve_days": {
   "2026-09-27": 1,
@@ -3212,7 +3212,7 @@
    "result": "racing"
   }
  ],
- "gen": 691,
+ "gen": 692,
  "gene_specs": {
   "bed.table_first": {
    "def": 0.0,
@@ -59422,6 +59422,53 @@
    "parent": "g486",
    "status": "contender"
   },
+  "g509": {
+   "born": 692,
+   "code": null,
+   "evals": [],
+   "exposure_spec": {
+    "gene": "focus.hurt_reset"
+   },
+   "genes": {
+    "bed.table_first": 1.0,
+    "brain.utility": 1.0,
+    "combat.ignore_walled_mobs": 1.0,
+    "combat.shield_guard": 1.0,
+    "death.recover_night_armor": 12.0,
+    "death.recover_value": 1.0,
+    "focus.commit": 1.0,
+    "focus.hurt_reset": 1.0,
+    "fortress.anchor_scope": 1.0,
+    "gather.coal_extra": 3.0,
+    "gather.coal_view_dist": 16.0,
+    "gear.sword_early": 1.0,
+    "learned.weight": 1.0,
+    "loop.stuck_s": 17.0,
+    "move.shore_first": 1.0,
+    "nav.surface_v2": 1.0,
+    "nav.unstuck_v2": 1.0,
+    "night.shelter_exit": 1.0,
+    "pearls.provoke_s": 19.0,
+    "plan.hide_hp": 15.0,
+    "plan.readiness": 1.0,
+    "portal.prepare_work_area": 1.0,
+    "portal.reserve_lava_bucket": 1.0,
+    "portal.site_maker": 1.0,
+    "route.armor_before_portal": 1.0,
+    "skill.enderman_warped": 1.0,
+    "skill.ruined_portal": 1.0,
+    "skill.stash": 1.0,
+    "stuck.item_progress": 1.0
+   },
+   "id": "g509",
+   "mutated": [
+    "focus.hurt_reset"
+   ],
+   "note": "suggested: focus.hurt_reset 1",
+   "pairs": [],
+   "parent": "g486",
+   "status": "contender"
+  },
   "g51": {
    "born": 66,
    "code": null,
@@ -67930,8 +67977,89 @@
   "mean_gap_ok": -0.1424,
   "n": 2859
  },
- "next_id": 509,
- "pending": null,
+ "next_id": 510,
+ "pending": {
+  "data_tasks": [
+   {
+    "asset": "rods-gen398-eval-g372-2.zip",
+    "kind": "start",
+    "late": true,
+    "seed": "D692-adm3hs",
+    "stage": "rods",
+    "synthetic": false
+   },
+   {
+    "kind": "natural",
+    "seed": "D692-ytu5em",
+    "stage": "spawn",
+    "synthetic": false
+   }
+  ],
+  "gen": 692,
+  "lineup": [
+   "g486",
+   "g507",
+   "g508",
+   "g509"
+  ],
+  "runs": [
+   "eval-g486-0",
+   "eval-g486-1",
+   "eval-g486-2",
+   "eval-g486-3",
+   "eval-g507-0",
+   "eval-g507-1",
+   "eval-g507-2",
+   "eval-g507-3",
+   "eval-g508-0",
+   "eval-g508-1",
+   "eval-g508-2",
+   "eval-g508-3",
+   "eval-g509-0",
+   "eval-g509-1",
+   "eval-g509-2",
+   "eval-g509-3",
+   "data-g486-0",
+   "data-g486-1"
+  ],
+  "seeds": [
+   "L692-65jw3u",
+   "L692-498m6j",
+   "L692-97k9z2",
+   "L692-mxr7r8"
+  ],
+  "sha": "cd02a2b64d9b92c1f9695439651f5f63de2d3663",
+  "started": "2026-12-20T15:12:35+00:00",
+  "tasks": [
+   {
+    "kind": "natural",
+    "seed": "L692-65jw3u",
+    "stage": "spawn",
+    "synthetic": false
+   },
+   {
+    "kind": "natural",
+    "seed": "L692-498m6j",
+    "stage": "spawn",
+    "synthetic": false
+   },
+   {
+    "asset": "nether-gen575-eval-g486-5.zip",
+    "kind": "start",
+    "seed": "L692-97k9z2",
+    "stage": "nether",
+    "synthetic": false
+   },
+   {
+    "kind": "combat",
+    "minutes": 10,
+    "scenario": "combat",
+    "seed": "L692-mxr7r8",
+    "stage": "combat",
+    "synthetic": false
+   }
+  ]
+ },
  "race_evidence_version": 2,
  "score_since_gen": 560,
  "score_version": 5,
@@ -72365,7 +72493,8 @@
   "{\"_exposure\": {\"gene\": \"water.swim\"}, \"_note\": \"2026-11-10 (Claude): shore swims by hand when the head is under water or there is no headway (Baritone plans nothing from under water, and the drowning reflex kept cutting shore off: 25 rounds in one laptop game; shore TIMEOUT 221 and STUCK 211 in 171 loop games).\", \"_priority\": true, \"water.swim\": 1}",
   "{\"_exposure\": {\"gene\": \"death.avoid_radius\"}, \"_note\": \"2026-11-09 (Claude): skip item recoveries at a place that already killed the bot twice.\", \"death.avoid_radius\": 24, \"death.recovery_v2\": 1, \"notes.persist\": 1}",
   "{\"_exposure\": {\"gene\": \"combat.retreat_fallback\"}, \"_note\": \"2026-11-09 (Claude): retreat ended NO_PROGRESS 263 times in 171 games (and in death 70 times) when Baritone found no way to run: sprint straight away over safe ground instead.\", \"combat.retreat_fallback\": 1}",
-  "{\"_exposure\": {\"gene\": \"plan.place_backoff\"}, \"_note\": \"2026-11-09 (Claude): a failed action is paused longer each time it fails at the same place, instead of every 60 s forever.\", \"plan.place_backoff\": 1}"
+  "{\"_exposure\": {\"gene\": \"plan.place_backoff\"}, \"_note\": \"2026-11-09 (Claude): a failed action is paused longer each time it fails at the same place, instead of every 60 s forever.\", \"plan.place_backoff\": 1}",
+  "{\"_exposure\": {\"gene\": \"focus.hurt_reset\"}, \"_note\": \"2026-11-09 (Claude): a hurt bot that stays committed to its skill re-ran the whole planner every tick; the health mark now resets when commitment answers the check.\", \"focus.hurt_reset\": 1}"
  ],
  "version": 1
 }
