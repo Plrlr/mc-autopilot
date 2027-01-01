@@ -2001,8 +2001,8 @@
    "sum": 0.34530694444444454
   },
   "focus.hurt_reset": {
-   "n": 0,
-   "sum": 0.0
+   "n": 1,
+   "sum": -0.6356250000000001
   },
   "food.early_stock": {
    "n": 7,
@@ -55122,6 +55122,26 @@
      735,
      "L735-ycy5ha",
      1.075
+    ],
+    [
+     739,
+     "L739-jqfe8w",
+     3.917
+    ],
+    [
+     739,
+     "L739-adyw5t",
+     4.619
+    ],
+    [
+     739,
+     "L739-58afqu",
+     0.479
+    ],
+    [
+     739,
+     "L739-36vdpp",
+     1.309
     ]
    ],
    "genes": {
@@ -56380,6 +56400,26 @@
      735,
      "L735-ycy5ha",
      1.218
+    ],
+    [
+     739,
+     "L739-jqfe8w",
+     8.627
+    ],
+    [
+     739,
+     "L739-adyw5t",
+     6.758
+    ],
+    [
+     739,
+     "L739-58afqu",
+     4.031
+    ],
+    [
+     739,
+     "L739-36vdpp",
+     1.516
     ]
    ],
    "genes": {
@@ -56437,6 +56477,26 @@
      735,
      "L735-ycy5ha",
      0.143
+    ],
+    [
+     739,
+     "L739-jqfe8w",
+     4.71
+    ],
+    [
+     739,
+     "L739-adyw5t",
+     2.139
+    ],
+    [
+     739,
+     "L739-58afqu",
+     3.552
+    ],
+    [
+     739,
+     "L739-36vdpp",
+     0.207
     ]
    ],
    "parent": "g491",
@@ -56465,6 +56525,26 @@
      735,
      "L735-ycy5ha",
      1.424
+    ],
+    [
+     739,
+     "L739-jqfe8w",
+     12.183
+    ],
+    [
+     739,
+     "L739-adyw5t",
+     6.612
+    ],
+    [
+     739,
+     "L739-58afqu",
+     2.411
+    ],
+    [
+     739,
+     "L739-36vdpp",
+     1.419
     ]
    ],
    "genes": {
@@ -56523,6 +56603,26 @@
      735,
      "L735-ycy5ha",
      0.349
+    ],
+    [
+     739,
+     "L739-jqfe8w",
+     8.266
+    ],
+    [
+     739,
+     "L739-adyw5t",
+     1.993
+    ],
+    [
+     739,
+     "L739-58afqu",
+     1.932
+    ],
+    [
+     739,
+     "L739-36vdpp",
+     0.11
     ]
    ],
    "parent": "g486",
@@ -59748,6 +59848,7 @@
   "g509": {
    "born": 692,
    "code": null,
+   "dropped_why": "-0.64 over 16 seeds, t -0.4",
    "evals": [
     [
      706,
@@ -59808,17 +59909,37 @@
      735,
      "L735-ycy5ha",
      1.122
+    ],
+    [
+     739,
+     "L739-jqfe8w",
+     3.726
+    ],
+    [
+     739,
+     "L739-adyw5t",
+     4.473
+    ],
+    [
+     739,
+     "L739-58afqu",
+     -2.059
+    ],
+    [
+     739,
+     "L739-36vdpp",
+     1.503
     ]
    ],
    "exposure": {
-    "acted": 6,
+    "acted": 9,
     "choices": 0,
     "ends": 0,
-    "games": 12,
+    "games": 16,
     "off": 0,
     "offers": 0,
     "ok": 0,
-    "on": 10,
+    "on": 15,
     "starts": 0
    },
    "exposure_spec": {
@@ -59920,10 +60041,30 @@
      735,
      "L735-ycy5ha",
      0.047
+    ],
+    [
+     739,
+     "L739-jqfe8w",
+     -0.191
+    ],
+    [
+     739,
+     "L739-adyw5t",
+     -0.146
+    ],
+    [
+     739,
+     "L739-58afqu",
+     -2.538
+    ],
+    [
+     739,
+     "L739-36vdpp",
+     0.194
     ]
    ],
    "parent": "g486",
-   "status": "contender"
+   "status": "rejected"
   },
   "g51": {
    "born": 66,
@@ -66626,7 +66767,7 @@
    "status": "rejected"
   }
  },
- "hazard_auc": 0.861,
+ "hazard_auc": 0.862,
  "insights": [
   "An urgent planner option that a reflex will cancel right away does harm. It breaks off the current fight, so planner conditions must match the reflex thresholds such as reflex.melee_dist.",
   "A skill's refusal checks must accept everything its reflex caller can hand it (reflex.melee_dist vs a hardcoded 4-block cutoff), or the reflex starts a skill that fails at once while the threat stays on us.",
@@ -68225,103 +68366,22 @@
   }
  },
  "merge": null,
- "model_adv_lo": -0.0109,
- "model_adv_r2": -0.011,
+ "model_adv_lo": -0.0057,
+ "model_adv_r2": -0.005,
  "model_keys": 77,
  "model_kind": "mlp",
- "model_r2": 0.29,
- "model_rows": 959886,
+ "model_r2": 0.317,
+ "model_rows": 961803,
  "model_sign": {
-  "agree": 0.5304,
+  "agree": 0.536,
   "games": 139,
-  "lo": 0.5075,
-  "mean_gap_bad": -0.3828,
-  "mean_gap_ok": -0.3056,
+  "lo": 0.5142,
+  "mean_gap_bad": -0.3615,
+  "mean_gap_ok": -0.0199,
   "n": 2890
  },
  "next_id": 510,
- "pending": {
-  "data_tasks": [
-   {
-    "asset": "end-gen265-data-g237-0.zip",
-    "kind": "start",
-    "late": true,
-    "seed": "D739-4dgkqe",
-    "stage": "end",
-    "synthetic": true
-   },
-   {
-    "kind": "natural",
-    "seed": "D739-j2cns6",
-    "stage": "spawn",
-    "synthetic": false
-   }
-  ],
-  "gen": 739,
-  "lineup": [
-   "g486",
-   "g509",
-   "g494",
-   "g493"
-  ],
-  "runs": [
-   "eval-g486-0",
-   "eval-g486-1",
-   "eval-g486-2",
-   "eval-g486-3",
-   "eval-g509-0",
-   "eval-g509-1",
-   "eval-g509-2",
-   "eval-g509-3",
-   "eval-g494-0",
-   "eval-g494-1",
-   "eval-g494-2",
-   "eval-g494-3",
-   "eval-g493-0",
-   "eval-g493-1",
-   "eval-g493-2",
-   "eval-g493-3",
-   "data-g486-0",
-   "data-g486-1"
-  ],
-  "seeds": [
-   "L739-jqfe8w",
-   "L739-adyw5t",
-   "L739-58afqu",
-   "L739-36vdpp"
-  ],
-  "sha": "cd02a2b64d9b92c1f9695439651f5f63de2d3663",
-  "started": "2027-01-01T11:28:32+00:00",
-  "tasks": [
-   {
-    "kind": "natural",
-    "seed": "L739-jqfe8w",
-    "stage": "spawn",
-    "synthetic": false
-   },
-   {
-    "kind": "natural",
-    "seed": "L739-adyw5t",
-    "stage": "spawn",
-    "synthetic": false
-   },
-   {
-    "asset": "nether-gen588-eval-g486-0.zip",
-    "kind": "start",
-    "seed": "L739-58afqu",
-    "stage": "nether",
-    "synthetic": false
-   },
-   {
-    "kind": "combat",
-    "minutes": 10,
-    "scenario": "combat",
-    "seed": "L739-36vdpp",
-    "stage": "combat",
-    "synthetic": false
-   }
-  ]
- },
+ "pending": null,
  "race_evidence_version": 2,
  "score_since_gen": 560,
  "score_version": 5,
@@ -69147,7 +69207,7 @@
   "explore.trust_collect": 0.15,
   "fluid.enclosed_tunnel": 0.108375,
   "focus.commit": 0.15346983749999998,
-  "focus.hurt_reset": 0.15,
+  "focus.hurt_reset": 0.1275,
   "food.early_stock": 0.13044936187499998,
   "food.eat_at": 0.1096213125,
   "food.eat_hurt_at": 0.1275,
@@ -69452,11 +69512,11 @@
   "attack:blaze": {
    "codes": {
     "DIED": 6,
-    "NOT_FOUND": 342,
+    "NOT_FOUND": 345,
     "UNREACHABLE": 3
    },
    "died": 6,
-   "n": 384,
+   "n": 387,
    "ok": 33,
    "sec": 6.7,
    "spent": 0.8
@@ -69500,12 +69560,12 @@
   "attack:chicken": {
    "codes": {
     "DIED": 23,
-    "NOT_FOUND": 598,
+    "NOT_FOUND": 599,
     "UNREACHABLE": 526
    },
    "died": 23,
-   "n": 7386,
-   "ok": 6239,
+   "n": 7393,
+   "ok": 6245,
    "sec": 6.4,
    "spent": 6.2
   },
@@ -69516,8 +69576,8 @@
     "UNREACHABLE": 453
    },
    "died": 40,
-   "n": 6215,
-   "ok": 5233,
+   "n": 6217,
+   "ok": 5235,
    "sec": 8.9,
    "spent": 8.4
   },
@@ -69549,21 +69609,21 @@
    "codes": {
     "DIED": 187,
     "NOT_FOUND": 600,
-    "UNREACHABLE": 3013
+    "UNREACHABLE": 3014
    },
    "died": 187,
-   "n": 5662,
-   "ok": 1862,
-   "sec": 8.7,
+   "n": 5665,
+   "ok": 1864,
+   "sec": 8.6,
    "spent": 8.2
   },
   "attack:ender_dragon": {
    "codes": {
-    "NOT_FOUND": 33,
+    "NOT_FOUND": 36,
     "UNREACHABLE": 1
    },
    "died": 0,
-   "n": 34,
+   "n": 37,
    "ok": 0,
    "sec": null,
    "spent": 0.3
@@ -69616,11 +69676,11 @@
   "attack:husk": {
    "codes": {
     "DIED": 87,
-    "NOT_FOUND": 290,
+    "NOT_FOUND": 292,
     "UNREACHABLE": 158
    },
    "died": 87,
-   "n": 695,
+   "n": 697,
    "ok": 160,
    "sec": 8.6,
    "spent": 5.3
@@ -69632,8 +69692,8 @@
     "UNREACHABLE": 151
    },
    "died": 108,
-   "n": 1516,
-   "ok": 910,
+   "n": 1517,
+   "ok": 911,
    "sec": 3.1,
    "spent": 3.3
   },
@@ -69663,11 +69723,11 @@
    "codes": {
     "DIED": 41,
     "NOT_FOUND": 768,
-    "UNREACHABLE": 747
+    "UNREACHABLE": 748
    },
    "died": 41,
-   "n": 7235,
-   "ok": 5679,
+   "n": 7244,
+   "ok": 5687,
    "sec": 8.8,
    "spent": 8.2
   },
@@ -69706,13 +69766,13 @@
   },
   "attack:sheep": {
    "codes": {
-    "DIED": 49,
-    "NOT_FOUND": 459,
-    "UNREACHABLE": 483
+    "DIED": 50,
+    "NOT_FOUND": 461,
+    "UNREACHABLE": 484
    },
-   "died": 49,
-   "n": 8718,
-   "ok": 7727,
+   "died": 50,
+   "n": 8732,
+   "ok": 7737,
    "sec": 8.2,
    "spent": 8.0
   },
@@ -69730,37 +69790,37 @@
   },
   "attack:skeleton": {
    "codes": {
-    "DIED": 1663,
-    "NOT_FOUND": 5722,
-    "UNREACHABLE": 4145
+    "DIED": 1667,
+    "NOT_FOUND": 5735,
+    "UNREACHABLE": 4162
    },
-   "died": 1663,
-   "n": 42214,
-   "ok": 30684,
+   "died": 1667,
+   "n": 42311,
+   "ok": 30747,
    "sec": 7.3,
    "spent": 6.6
   },
   "attack:slime": {
    "codes": {
-    "DIED": 15,
-    "NOT_FOUND": 51,
-    "UNREACHABLE": 23
+    "DIED": 17,
+    "NOT_FOUND": 54,
+    "UNREACHABLE": 24
    },
-   "died": 15,
-   "n": 346,
-   "ok": 257,
+   "died": 17,
+   "n": 363,
+   "ok": 268,
    "sec": 2.7,
    "spent": 3.4
   },
   "attack:spider": {
    "codes": {
     "DIED": 781,
-    "NOT_FOUND": 2336,
-    "UNREACHABLE": 2895
+    "NOT_FOUND": 2339,
+    "UNREACHABLE": 2898
    },
    "died": 781,
-   "n": 16094,
-   "ok": 10082,
+   "n": 16128,
+   "ok": 10110,
    "sec": 5.3,
    "spent": 5.1
   },
@@ -69802,25 +69862,25 @@
   },
   "attack:wither_skeleton": {
    "codes": {
-    "DIED": 40,
-    "NOT_FOUND": 290,
+    "DIED": 41,
+    "NOT_FOUND": 293,
     "UNREACHABLE": 6
    },
-   "died": 40,
-   "n": 526,
-   "ok": 190,
+   "died": 41,
+   "n": 535,
+   "ok": 195,
    "sec": 4.8,
    "spent": 2.1
   },
   "attack:zombie": {
    "codes": {
-    "DIED": 4591,
-    "NOT_FOUND": 12035,
-    "UNREACHABLE": 6919
+    "DIED": 4593,
+    "NOT_FOUND": 12053,
+    "UNREACHABLE": 6924
    },
-   "died": 4591,
-   "n": 79630,
-   "ok": 56085,
+   "died": 4593,
+   "n": 79772,
+   "ok": 56202,
    "sec": 6.0,
    "spent": 5.5
   },
@@ -69831,8 +69891,8 @@
     "UNREACHABLE": 85
    },
    "died": 44,
-   "n": 797,
-   "ok": 454,
+   "n": 801,
+   "ok": 458,
    "sec": 6.2,
    "spent": 5.4
   },
@@ -69896,8 +69956,8 @@
     "DIED": 10
    },
    "died": 10,
-   "n": 2352,
-   "ok": 2342,
+   "n": 2366,
+   "ok": 2356,
    "sec": 0.2,
    "spent": 0.4
   },
@@ -69908,32 +69968,32 @@
     "STUCK": 1162
    },
    "died": 194,
-   "n": 17509,
-   "ok": 15973,
+   "n": 17562,
+   "ok": 16026,
    "sec": 19.8,
    "spent": 24.2
   },
   "collect:diamond": {
    "codes": {
     "NOT_FOUND": 51,
-    "NO_PROGRESS": 20,
+    "NO_PROGRESS": 21,
     "STUCK": 63
    },
    "died": 17,
-   "n": 5052,
-   "ok": 4901,
+   "n": 5055,
+   "ok": 4903,
    "sec": 3.0,
-   "spent": 10.7
+   "spent": 10.8
   },
   "collect:flint": {
    "codes": {
-    "NOT_FOUND": 142,
-    "NO_ROOM": 8804,
-    "STUCK": 235
+    "NOT_FOUND": 150,
+    "NO_ROOM": 8829,
+    "STUCK": 236
    },
    "died": 72,
-   "n": 13035,
-   "ok": 3723,
+   "n": 13082,
+   "ok": 3735,
    "sec": 13.5,
    "spent": 13.0
   },
@@ -69948,12 +70008,12 @@
   "collect:log": {
    "codes": {
     "NOT_FOUND": 17792,
-    "STUCK": 1831,
+    "STUCK": 1841,
     "WRONG_PLACE": 1024
    },
    "died": 114,
-   "n": 45720,
-   "ok": 24271,
+   "n": 45788,
+   "ok": 24329,
    "sec": 22.2,
    "spent": 19.4
   },
@@ -69984,23 +70044,23 @@
    "codes": {
     "DIED": 426,
     "NOT_FOUND": 702,
-    "STUCK": 2151
+    "STUCK": 2156
    },
    "died": 426,
-   "n": 19711,
-   "ok": 16194,
+   "n": 19771,
+   "ok": 16249,
    "sec": 24.9,
    "spent": 39.9
   },
   "collect:stone": {
    "codes": {
     "DIED": 163,
-    "STUCK": 1180,
-    "TIMEOUT": 151
+    "STUCK": 1186,
+    "TIMEOUT": 154
    },
    "died": 163,
-   "n": 12146,
-   "ok": 10452,
+   "n": 12182,
+   "ok": 10479,
    "sec": 38.0,
    "spent": 41.9
   },
@@ -70052,8 +70112,8 @@
     "UNREACHABLE": 13
    },
    "died": 3,
-   "n": 6608,
-   "ok": 6586,
+   "n": 6629,
+   "ok": 6607,
    "sec": 0.8,
    "spent": 1.4
   },
@@ -70064,8 +70124,8 @@
     "NO_ROOM": 3
    },
    "died": 0,
-   "n": 231,
-   "ok": 157,
+   "n": 233,
+   "ok": 159,
    "sec": 0.8,
    "spent": 0.8
   },
@@ -70075,8 +70135,8 @@
     "TIMEOUT": 11
    },
    "died": 0,
-   "n": 18664,
-   "ok": 18650,
+   "n": 18713,
+   "ok": 18699,
    "sec": 0.5,
    "spent": 0.6
   },
@@ -70084,21 +70144,21 @@
    "codes": {
     "NO_ROOM": 7,
     "TIMEOUT": 10,
-    "UNREACHABLE": 2
+    "UNREACHABLE": 4
    },
    "died": 0,
-   "n": 739,
-   "ok": 720,
+   "n": 743,
+   "ok": 722,
    "sec": 0.8,
-   "spent": 2.8
+   "spent": 2.9
   },
   "craft:flint_and_steel": {
    "codes": {
     "DIED": 1
    },
    "died": 1,
-   "n": 2340,
-   "ok": 2339,
+   "n": 2347,
+   "ok": 2346,
    "sec": 0.5,
    "spent": 0.5
   },
@@ -70109,8 +70169,8 @@
     "UNREACHABLE": 110
    },
    "died": 15,
-   "n": 8752,
-   "ok": 8571,
+   "n": 8775,
+   "ok": 8594,
    "sec": 0.8,
    "spent": 2.6
   },
@@ -70136,8 +70196,8 @@
     "UNREACHABLE": 1
    },
    "died": 0,
-   "n": 1880,
-   "ok": 1869,
+   "n": 1886,
+   "ok": 1875,
    "sec": 0.8,
    "spent": 1.3
   },
@@ -70147,8 +70207,8 @@
     "UNREACHABLE": 13
    },
    "died": 3,
-   "n": 3112,
-   "ok": 3096,
+   "n": 3121,
+   "ok": 3105,
    "sec": 0.8,
    "spent": 1.9
   },
@@ -70159,20 +70219,20 @@
     "UNREACHABLE": 4
    },
    "died": 2,
-   "n": 2570,
-   "ok": 2560,
+   "n": 2578,
+   "ok": 2568,
    "sec": 0.8,
    "spent": 1.5
   },
   "craft:iron_pickaxe": {
    "codes": {
-    "NO_RECIPE": 457,
+    "NO_RECIPE": 458,
     "NO_ROOM": 31,
     "UNREACHABLE": 47
    },
    "died": 6,
-   "n": 7137,
-   "ok": 6595,
+   "n": 7161,
+   "ok": 6618,
    "sec": 0.8,
    "spent": 1.8
   },
@@ -70183,8 +70243,8 @@
     "UNREACHABLE": 7
    },
    "died": 2,
-   "n": 5077,
-   "ok": 5065,
+   "n": 5092,
+   "ok": 5080,
    "sec": 0.8,
    "spent": 1.8
   },
@@ -70195,8 +70255,8 @@
     "TIMEOUT": 7
    },
    "died": 8,
-   "n": 73069,
-   "ok": 73053,
+   "n": 73259,
+   "ok": 73243,
    "sec": 0.5,
    "spent": 0.5
   },
@@ -70207,8 +70267,8 @@
     "UNREACHABLE": 11
    },
    "died": 5,
-   "n": 5102,
-   "ok": 5079,
+   "n": 5116,
+   "ok": 5093,
    "sec": 0.8,
    "spent": 2.4
   },
@@ -70218,8 +70278,8 @@
     "TIMEOUT": 3
    },
    "died": 6,
-   "n": 40813,
-   "ok": 40804,
+   "n": 40925,
+   "ok": 40916,
    "sec": 0.5,
    "spent": 0.5
   },
@@ -70229,8 +70289,8 @@
     "UNREACHABLE": 16
    },
    "died": 0,
-   "n": 2185,
-   "ok": 2152,
+   "n": 2190,
+   "ok": 2157,
    "sec": 0.8,
    "spent": 2.2
   },
@@ -70241,32 +70301,32 @@
     "UNREACHABLE": 229
    },
    "died": 13,
-   "n": 13912,
-   "ok": 11909,
+   "n": 13939,
+   "ok": 11936,
    "sec": 0.8,
    "spent": 2.1
   },
   "craft:stone_sword": {
    "codes": {
-    "NOT_FOUND": 273,
-    "NO_ROOM": 53,
+    "NEED_ITEM": 54,
+    "NOT_FOUND": 274,
     "UNREACHABLE": 86
    },
    "died": 6,
-   "n": 8915,
-   "ok": 8445,
+   "n": 8942,
+   "ok": 8469,
    "sec": 0.8,
    "spent": 2.0
   },
   "craft:torch": {
    "codes": {
     "DIED": 13,
-    "NO_RECIPE": 7014,
+    "NO_RECIPE": 7026,
     "TIMEOUT": 130
    },
    "died": 13,
-   "n": 27956,
-   "ok": 20799,
+   "n": 28036,
+   "ok": 20867,
    "sec": 0.8,
    "spent": 1.0
   },
@@ -70277,20 +70337,20 @@
     "UNREACHABLE": 514
    },
    "died": 3,
-   "n": 15679,
-   "ok": 14343,
+   "n": 15710,
+   "ok": 14374,
    "sec": 0.8,
    "spent": 2.1
   },
   "craft:wooden_sword": {
    "codes": {
     "NEED_ITEM": 132,
-    "NOT_FOUND": 582,
+    "NOT_FOUND": 584,
     "NO_ROOM": 45
    },
    "died": 2,
-   "n": 12559,
-   "ok": 11760,
+   "n": 12589,
+   "ok": 11788,
    "sec": 0.8,
    "spent": 1.1
   },
@@ -70345,10 +70405,10 @@
     "TIMEOUT": 1
    },
    "died": 11,
-   "n": 671,
-   "ok": 484,
-   "sec": 50.4,
-   "spent": 68.6
+   "n": 673,
+   "ok": 486,
+   "sec": 50.3,
+   "spent": 68.4
   },
   "dig_portal": {
    "codes": {
@@ -70364,30 +70424,30 @@
   },
   "dragon": {
    "codes": {
-    "DIED": 87
+    "DIED": 88
    },
-   "died": 87,
-   "n": 87,
+   "died": 88,
+   "n": 88,
    "ok": 0,
    "sec": null,
-   "spent": 124.0
+   "spent": 123.4
   },
   "drain_tunnel": {
    "codes": {},
    "died": 0,
-   "n": 961,
-   "ok": 961,
-   "sec": 2.4,
+   "n": 965,
+   "ok": 965,
+   "sec": 2.5,
    "spent": 3.2
   },
   "eat": {
    "codes": {
-    "DIED": 221,
+    "DIED": 222,
     "TIMEOUT": 446
    },
-   "died": 221,
-   "n": 55884,
-   "ok": 55217,
+   "died": 222,
+   "n": 55973,
+   "ok": 55305,
    "sec": 1.8,
    "spent": 1.8
   },
@@ -70442,28 +70502,28 @@
     "USE_FAILED": 8
    },
    "died": 1,
-   "n": 8039,
-   "ok": 8025,
+   "n": 8063,
+   "ok": 8049,
    "sec": 0.4,
    "spent": 0.4
   },
   "equip:shield": {
    "codes": {},
    "died": 0,
-   "n": 5598,
-   "ok": 5598,
+   "n": 5614,
+   "ok": 5614,
    "sec": 0.1,
    "spent": 0.1
   },
   "explore:any": {
    "codes": {
     "HAZARD": 1984,
-    "STUCK": 4392,
+    "STUCK": 4394,
     "UNREACHABLE": 13985
    },
    "died": 120,
-   "n": 34876,
-   "ok": 13984,
+   "n": 34892,
+   "ok": 13995,
    "sec": 35.0,
    "spent": 19.2
   },
@@ -70493,11 +70553,11 @@
    "codes": {
     "ALREADY_DONE": 1406,
     "STUCK": 978,
-    "TIMEOUT": 782
+    "TIMEOUT": 785
    },
-   "died": 390,
-   "n": 16656,
-   "ok": 12035,
+   "died": 391,
+   "n": 16682,
+   "ok": 12056,
    "sec": 23.5,
    "spent": 26.0
   },
@@ -70515,14 +70575,14 @@
   },
   "explore:gravel": {
    "codes": {
-    "ALREADY_DONE": 5859,
+    "ALREADY_DONE": 5876,
     "TIMEOUT": 1
    },
    "died": 0,
-   "n": 5951,
-   "ok": 91,
-   "sec": 21.5,
-   "spent": 0.4
+   "n": 5971,
+   "ok": 94,
+   "sec": 22.0,
+   "spent": 0.5
   },
   "explore:lava": {
    "codes": {
@@ -70536,12 +70596,12 @@
   },
   "explore:log": {
    "codes": {
-    "ALREADY_DONE": 6975,
+    "ALREADY_DONE": 6978,
     "HAZARD": 657,
     "STUCK": 1325
    },
    "died": 44,
-   "n": 13781,
+   "n": 13784,
    "ok": 4615,
    "sec": 18.5,
    "spent": 9.2
@@ -70578,25 +70638,25 @@
   },
   "explore:water": {
    "codes": {
-    "ALREADY_DONE": 251,
+    "ALREADY_DONE": 254,
     "STUCK": 1,
     "TIMEOUT": 6
    },
    "died": 1,
-   "n": 451,
-   "ok": 191,
-   "sec": 25.0,
-   "spent": 11.2
+   "n": 457,
+   "ok": 194,
+   "sec": 24.5,
+   "spent": 11.0
   },
   "fill_bucket:water": {
    "codes": {
-    "NOT_FOUND": 246,
-    "TIMEOUT": 145,
+    "NOT_FOUND": 249,
+    "TIMEOUT": 147,
     "UNREACHABLE": 233
    },
    "died": 16,
-   "n": 2747,
-   "ok": 1992,
+   "n": 2761,
+   "ok": 2001,
    "sec": 10.1,
    "spent": 22.4
   },
@@ -70811,15 +70871,15 @@
   },
   "fortress:blazes": {
    "codes": {
-    "DIED": 498,
-    "NOT_FOUND": 1572,
+    "DIED": 500,
+    "NOT_FOUND": 1584,
     "TIMEOUT": 240
    },
-   "died": 498,
-   "n": 2347,
+   "died": 500,
+   "n": 2361,
    "ok": 14,
    "sec": 100.1,
-   "spent": 65.3
+   "spent": 65.1
   },
   "fortress:find": {
    "codes": {
@@ -70871,20 +70931,20 @@
     "TIMEOUT": 316
    },
    "died": 93,
-   "n": 4244,
-   "ok": 3467,
+   "n": 4248,
+   "ok": 3471,
    "sec": 15.0,
    "spent": 32.1
   },
   "goto:surface": {
    "codes": {
-    "STUCK": 1358,
+    "STUCK": 1364,
     "TIMEOUT": 98,
-    "UNREACHABLE": 2565
+    "UNREACHABLE": 2571
    },
-   "died": 97,
-   "n": 20676,
-   "ok": 16558,
+   "died": 98,
+   "n": 20732,
+   "ok": 16601,
    "sec": 7.5,
    "spent": 24.1
   },
@@ -70953,14 +71013,14 @@
   "obsidian_pool": {
    "codes": {
     "DIED": 11,
-    "NOT_FOUND": 501,
+    "NOT_FOUND": 502,
     "NO_PROGRESS": 225
    },
    "died": 11,
-   "n": 1093,
+   "n": 1094,
    "ok": 354,
    "sec": 141.6,
-   "spent": 55.9
+   "spent": 55.8
   },
   "panic_box": {
    "codes": {
@@ -70980,8 +71040,8 @@
     "STUCK": 116
    },
    "died": 6,
-   "n": 7138,
-   "ok": 7016,
+   "n": 7142,
+   "ok": 7020,
    "sec": 0.1,
    "spent": 0.7
   },
@@ -70992,8 +71052,8 @@
     "TIMEOUT": 3
    },
    "died": 44,
-   "n": 58584,
-   "ok": 58180,
+   "n": 58770,
+   "ok": 58366,
    "sec": 4.5,
    "spent": 4.6
   },
@@ -71065,13 +71125,13 @@
   },
   "retreat": {
    "codes": {
-    "DIED": 4780,
-    "NO_PROGRESS": 13811,
-    "TIMEOUT": 1047
+    "DIED": 4792,
+    "NO_PROGRESS": 13844,
+    "TIMEOUT": 1050
    },
-   "died": 4780,
-   "n": 100083,
-   "ok": 80340,
+   "died": 4792,
+   "n": 100363,
+   "ok": 80571,
    "sec": 4.8,
    "spent": 4.9
   },
@@ -71107,24 +71167,24 @@
   },
   "shelter": {
    "codes": {
-    "NEED_ITEM": 2423,
-    "NO_ROOM": 4270,
-    "USE_FAILED": 1643
+    "NEED_ITEM": 2424,
+    "NO_ROOM": 4274,
+    "USE_FAILED": 1646
    },
    "died": 172,
-   "n": 12680,
-   "ok": 2944,
-   "sec": 262.9,
+   "n": 12693,
+   "ok": 2947,
+   "sec": 262.8,
    "spent": 91.4
   },
   "shelter:heal": {
    "codes": {
     "DIED": 349,
     "HAZARD": 161,
-    "NEED_ITEM": 397
+    "NEED_ITEM": 399
    },
    "died": 349,
-   "n": 1141,
+   "n": 1143,
    "ok": 234,
    "sec": 4.9,
    "spent": 6.3
@@ -71144,12 +71204,12 @@
   "shore": {
    "codes": {
     "DIED": 266,
-    "STUCK": 8172,
-    "TIMEOUT": 10228
+    "STUCK": 8189,
+    "TIMEOUT": 10234
    },
    "died": 266,
-   "n": 77605,
-   "ok": 58939,
+   "n": 77775,
+   "ok": 59086,
    "sec": 7.0,
    "spent": 20.5
   },
@@ -71182,8 +71242,8 @@
     "UNREACHABLE": 49
    },
    "died": 1,
-   "n": 4184,
-   "ok": 4077,
+   "n": 4185,
+   "ok": 4078,
    "sec": 0.8,
    "spent": 8.8
   },
@@ -71206,8 +71266,8 @@
     "UNREACHABLE": 53
    },
    "died": 5,
-   "n": 5268,
-   "ok": 5186,
+   "n": 5270,
+   "ok": 5188,
    "sec": 0.8,
    "spent": 7.0
   },
@@ -71218,8 +71278,8 @@
     "UNREACHABLE": 65
    },
    "died": 19,
-   "n": 5530,
-   "ok": 5415,
+   "n": 5532,
+   "ok": 5417,
    "sec": 0.8,
    "spent": 8.0
   },
@@ -71245,13 +71305,13 @@
   },
   "smelt:iron_ingot": {
    "codes": {
-    "DIED": 185,
+    "DIED": 186,
     "NO_PROGRESS": 180,
-    "UNREACHABLE": 2012
+    "UNREACHABLE": 2016
    },
-   "died": 185,
-   "n": 45703,
-   "ok": 43158,
+   "died": 186,
+   "n": 45824,
+   "ok": 43274,
    "sec": 1.2,
    "spent": 17.6
   },
@@ -71272,8 +71332,8 @@
     "USE_FAILED": 124
    },
    "died": 0,
-   "n": 15717,
-   "ok": 15565,
+   "n": 15738,
+   "ok": 15586,
    "sec": 0.8,
    "spent": 0.9
   },
@@ -71290,12 +71350,12 @@
   "unstuck": {
    "codes": {
     "DIED": 82,
-    "STUCK": 3570,
-    "TIMEOUT": 1041
+    "STUCK": 3575,
+    "TIMEOUT": 1043
    },
    "died": 82,
-   "n": 23099,
-   "ok": 18406,
+   "n": 23143,
+   "ok": 18443,
    "sec": 3.6,
    "spent": 13.2
   }
@@ -71465,10 +71525,6 @@
   ],
   "end": [
    [
-    350,
-    0
-   ],
-   [
     351,
     0
    ],
@@ -71622,6 +71678,10 @@
    ],
    [
     735,
+    0
+   ],
+   [
+    739,
     0
    ]
   ],
@@ -71989,22 +72049,6 @@
   ],
   "nether": [
    [
-    592,
-    0
-   ],
-   [
-    597,
-    0
-   ],
-   [
-    597,
-    0
-   ],
-   [
-    597,
-    0
-   ],
-   [
     604,
     0
    ],
@@ -72146,6 +72190,22 @@
    ],
    [
     735,
+    0
+   ],
+   [
+    739,
+    0
+   ],
+   [
+    739,
+    0
+   ],
+   [
+    739,
+    0
+   ],
+   [
+    739,
     0
    ]
   ],
@@ -72301,42 +72361,6 @@
   ],
   "spawn": [
    [
-    706,
-    1
-   ],
-   [
-    706,
-    0
-   ],
-   [
-    706,
-    1
-   ],
-   [
-    706,
-    0
-   ],
-   [
-    706,
-    0
-   ],
-   [
-    706,
-    1
-   ],
-   [
-    728,
-    0
-   ],
-   [
-    728,
-    1
-   ],
-   [
-    728,
-    1
-   ],
-   [
     728,
     0
    ],
@@ -72459,6 +72483,42 @@
    [
     735,
     1
+   ],
+   [
+    739,
+    0
+   ],
+   [
+    739,
+    0
+   ],
+   [
+    739,
+    1
+   ],
+   [
+    739,
+    0
+   ],
+   [
+    739,
+    1
+   ],
+   [
+    739,
+    1
+   ],
+   [
+    739,
+    1
+   ],
+   [
+    739,
+    1
+   ],
+   [
+    739,
+    0
    ]
   ],
   "stronghold": [
